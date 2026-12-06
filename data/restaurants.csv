@@ -1,0 +1,603 @@
+restaurant_id,name,city,category,size_band,joined_date,months_on_platform,dark_kitchen,left_date,stats_tab_opened_ever,pdf_reports_sent,pdf_reports_opened
+R10166,Third Street Burger Bar,Quenza,Burgers,small,2023-05-07,40,0,,0,12,2
+R10617,Green Roastery,Kalvera,Breakfast and coffee,medium,2023-10-22,34,0,,0,12,0
+R10666,Corner Noodle Bar,Falloby,Noodles and wok,small,2025-11-05,10,0,,0,10,0
+R10813,Amber Sweet Shop,Vardessa,Bakery and desserts,small,2024-07-10,26,0,,1,12,0
+R10909,Green Bowls,Avelon,Healthy bowls,medium,2025-01-17,19,0,,0,12,0
+R10960,Mama Oven,Grenholt,Pizza,small,2026-06-06,3,0,,0,3,0
+R11245,Station Masala,Eskarra,Curry house,small,2025-02-22,18,0,,0,12,1
+R11421,Sunny Fresh Kitchen,Halvik,Healthy bowls,small,2025-05-07,16,0,,0,12,0
+R11555,Morning Fresh Kitchen,Yarrowin,Healthy bowls,medium,2025-12-25,8,0,,0,9,0
+R11577,Two Sisters Burger Bar,Brennmark,Burgers,medium,2023-09-14,36,0,,0,12,1
+R11588,Uncle Slice,Kalvera,Pizza,medium,2024-08-04,25,0,,0,12,1
+R11634,Twin Coop,Brennmark,Chicken and wings,small,2021-02-23,66,0,,0,12,0
+R12179,Market Charcoal,Quenza,Grill and kebab,small,2023-03-27,38,0,2026-05-18,0,9,0
+R12219,Red Brick Wasabi,Pellmoor,Sushi and rolls,medium,2022-12-02,40,0,2026-03-21,0,7,1
+R12387,Rooftop Crust,Marrowin,Pizza,small,2026-03-12,5,0,2026-08-20,0,6,0
+R12387,Rooftop Crust,Marrowin,Pizza,small,2026-03-12,5,0,2026-08-20,0,6,0
+R12792,Corner Fried Chicken,Halvik,Chicken and wings,medium,2022-12-28,44,0,,0,12,1
+R13049,Painted Cantina,Kalvera,Tacos and burritos,small,2026-01-30,7,0,,0,8,0
+R13473,Market Rolls,Falloby,Sushi and rolls,large,2025-12-08,9,0,,0,9,2
+R13584,Brass Buns,Kalvera,Burgers,medium,2024-07-02,26,0,,0,12,3
+R13626,Market Pizzeria,Vardessa,Pizza,medium,2025-01-28,19,0,,1,12,0
+R13638,Red Brick Cafe,Grenholt,Breakfast and coffee,small,2024-11-16,22,0,,0,12,0
+R13776,Crooked Sushi,Kalvera,Sushi and rolls,small,2019-08-06,84,0,2026-08-08,0,12,1
+R13902,Riverside Oven,Holmsted,Pizza,small,2021-11-14,58,0,2026-08-31,0,12,0
+R13991,Lucky Slice,Marrowin,Pizza,small,2020-06-03,75,0,,0,12,3
+R14042,Silver Rice House,Norhaven,Sushi and rolls,small,2025-12-13,2,0,2026-02-20,0,3,1
+R14462,Tiny Dough,Holmsted,Pizza,small,2026-03-06,6,0,,0,6,0
+R14526,Golden Pelmeni Bar,Quenza,Dumplings,small,2025-09-28,11,0,,0,12,0
+R14664,Red Brick Brunch Room,Oskarn,Breakfast and coffee,medium,2024-10-24,22,0,,0,12,0
+R14731,Station Skewer,Tarnwick,Grill and kebab,small,2024-01-04,32,0,,0,12,0
+R14804,Copper Oven,Avelon,Pizza,small,2025-04-17,17,0,,0,12,1
+R14846,Quiet Wok,Oskarn,Noodles and wok,small,2025-09-20,11,0,,0,12,1
+R15062,Hidden Broth,Oskarn,Noodles and wok,medium,2023-06-26,38,0,,0,12,0
+R15256,Blue Door Grill,Jorvale,Grill and kebab,medium,2024-03-14,30,0,,0,12,6
+R15325,Paper Slice, Avelon,Pizza,small,2024-03-12,25,0,2026-04-15,0,8,0
+R15649,Harbour Rolls,Falloby,Sushi and rolls,small,2021-03-04,66,0,,0,12,1
+R15681,Little Tortilla,Falloby,Tacos and burritos,small,2022-02-01,55,0,,0,12,0
+R15837,Salt and Burrito Bar,Kalvera,Tacos and burritos,small,2024-07-07,26,0,,0,12,0
+R16115,Little Skewer,Avelon,Grill and kebab,medium,2026-07-04,2,0,,0,2,0
+R16118,Garden Grill,Tarnwick,Grill and kebab,small,2023-11-20,33,0,,0,12,0
+R16268,Humble Taqueria,Avelon,Tacos and burritos,small,2022-08-15,49,0,,0,12,0
+R16469,Smoky Pelmeni Bar,Falloby,Dumplings,small,2024-02-10,30,0,2026-07-26,0,11,4
+R16632,Happy Noodle Bar,Kalvera,Noodles and wok,small,2026-06-14,3,0,,0,3,0
+R16680,White Stone Ramen House,Avelon,Noodles and wok,small,2021-04-11,54,0,2025-09-27,0,1,0
+R16769,Garden Wok,Kalvera,Noodles and wok,medium,2023-03-23,41,0,,0,12,0
+R16932,Painted Kebab House,Corvane,Grill and kebab,small,2024-05-13,28,0,,0,12,0
+R17118,Amber Fried Chicken,Oskarn,Chicken and wings,medium,2023-10-08,35,0,,1,12,0
+R17212,Corner Buns,Falloby,Burgers,small,2023-08-20,27,0,2025-11-25,0,3,0
+R17336,White Stone Grill,Istrana,Grill and kebab,large,2022-10-22,46,0,,0,12,1
+R17618,Blue Door Crust,Halvik,Pizza,medium,2023-08-04,37,0,,1,12,0
+R17698,Lantern Broth,Brakewen,Noodles and wok,small,2023-05-03,40,0,,0,12,0
+R17825,Third Street Maki Bar,Istrana,Sushi and rolls,medium,2024-06-18,26,0,,0,12,0
+R18000,Happy Breakfast Club,Jorvale,Breakfast and coffee,small,2022-01-26,53,0,2026-07-01,0,10,0
+R18032,Market Patty,Zellin,Burgers,small,2023-02-11,36,0,2026-02-05,0,6,0
+R18052,Painted Wok,Kalvera,Noodles and wok,medium,2024-08-18,22,0,2026-07-01,0,10,2
+R18053,Urban Skewer,Eskarra,Grill and kebab,small,2026-05-21,3,0,,1,4,0
+R18064,Paper Smash,Avelon,Burgers,medium,2023-03-15,42,0,,0,12,1
+R18093,Painted Mangal,Zellin,Grill and kebab,small,2024-10-12,17,0,2026-03-20,0,7,0
+R18233,Hidden Oven,Pellmoor,Pizza,small,2023-10-31,28,0,2026-03-12,0,7,0
+R18314,Cedar Cafe,Avelon,Breakfast and coffee,small,2026-04-22,4,0,,0,5,0
+R18339,Crooked Grill,Grenholt,Grill and kebab,small,2025-11-16,2,0,2026-01-17,0,3,1
+R18363,Hidden Salad Bar,Kalvera,Healthy bowls,small,2024-08-07,25,0,,0,12,0
+R18396,Noble Charcoal,Falloby,Grill and kebab,large,2024-02-18,30,0,,0,12,1
+R18448,Smoky Noodle Bar,Wesmira,Noodles and wok,large,2022-07-02,50,0,,1,12,1
+R18576,Urban Burger Bar,Thessmar,Burgers,small,2026-05-19,3,0,,1,4,1
+R18648,Mama Crust,Pellmoor,Pizza,small,2026-04-27,4,0,,0,5,0
+R18785,Rustic Crust,Eskarra,Pizza,large,2023-07-29,37,0,,1,12,0
+R18821,Sunny Burger Bar,Thessmar,Burgers,small,2020-03-04,78,0,,0,12,0
+R18918,Third Street Chopsticks,Avelon,Noodles and wok,small,2024-10-22,22,0,,1,12,4
+R19142,Crooked Chopsticks,Brennmark,Noodles and wok,small,2024-06-16,17,0,2025-11-17,0,3,0
+R19262,Black Pepper Crust,Ravenmot,Pizza,small,2026-07-29,1,0,,0,2,0
+R19266,Humble Cafe,Brennmark,Breakfast and coffee,large,2022-09-07,48,0,,0,12,0
+R19328,Hidden Wasabi,Yarrowin,Sushi and rolls,medium,2024-12-12,21,0,,0,12,0
+R19365,Wild Spice Room,Lindessa,Curry house,small,2022-10-16,47,0,,0,12,0
+R19392,Velvet Pastry,Medrith,Bakery and desserts,medium,2023-07-01,38,0,2026-08-19,1,12,5
+R19424,Blue Door Buns,Jorvale,Burgers,small,2026-01-26,7,0,,0,8,0
+R19577,Garden Dough,Eskarra,Pizza,medium,2022-11-08,46,0,,0,12,0
+R19642,White Stone Fried Chicken,Brakewen,Chicken and wings,medium,2021-10-03,59,0,,0,12,1
+R19705,Harbour Dough,Tarnwick,Pizza,small,2024-11-06,22,0,,0,12,0
+R19707,Rooftop Curry House,Thessmar,Curry house,small,2022-12-26,44,0,,1,12,0
+R20007,Uncle Steam Basket,Istrana,Dumplings,small,2023-11-14,34,0,,0,12,1
+R20377,Rustic Pizzeria,Jorvale,Pizza,small,2026-07-05,2,0,,0,2,0
+R20644,Tiny Mangal,Ulmsted,Grill and kebab,small,2025-03-20,17,0,,0,12,0
+R20974,Riverside Slice,Halvik,Pizza,medium,2024-01-02,32,0,,0,12,2
+R21041,Garden Tortilla,Tarnwick,Tacos and burritos,small,2024-06-13,24,0,2026-06-16,0,10,0
+R21106,Cedar Spice Room,Ravenmot,Curry house,medium,2024-12-31,20,0,,0,12,0
+R21239,Wandering Dough,Oskarn,Pizza,small,2022-10-03,47,0,,0,12,0
+R21464,Black Pepper Dough Room,Ulmsted,Dumplings,small,2022-04-08,53,0,,0,12,0
+R21505,Wandering Maki Bar,Dunmera,Sushi and rolls,small,2022-12-03,45,0,,0,12,0
+R21588,Riverside Burger Bar,Brennmark,Burgers,large,2021-12-17,49,0,2026-01-20,0,5,0
+R21625,Brass Ramen House,Marrowin,Noodles and wok,small,2026-03-31,5,0,,0,6,0
+R21669,Red Brick Roastery,Avelon,Breakfast and coffee,small,2020-08-06,73,0,,0,12,2
+R21742,Cedar Wok,Eskarra,Noodles and wok,medium,2023-08-21,36,0,,0,12,0
+R21746,Garden Broth,Ravenmot,Noodles and wok,small,2024-07-24,25,0,,0,12,0
+R21833,Brass Wings,Vardessa,Chicken and wings,small,2026-07-08,2,0,,0,2,0
+R21846,Green Steam Basket,Brennmark,Dumplings,medium,2025-07-16,14,0,,0,12,0
+R21948,Green Burger Bar,Avelon,Burgers,small,2019-06-22,82,0,2026-04-09,0,8,1
+R21967,Smoky Rice House,Istrana,Sushi and rolls,small,2024-02-11,28,0,2026-06-17,0,10,1
+R22266,Juniper Grill,Brennmark,Grill and kebab,small,2023-12-21,31,0,2026-07-08,0,11,0
+R22654,Lumio Poke,Avelon,Healthy bowls,medium,2026-06-07,3,1,,0,0,0
+R22739,Silver Dough,Quenza,Pizza,medium,2024-11-16,22,0,,1,12,0
+R22870,Salt and Burger Bar,Wesmira,Burgers,small,2023-01-19,34,0,2025-11-14,0,3,0
+R22919,Silver Rolls,Wesmira,Sushi and rolls,small,2025-01-29,19,0,,0,12,0
+R23148,Red Brick Dough Room,Eskarra,Dumplings,small,2021-08-19,60,0,,0,12,0
+R23248,Sunny Patty,Yarrowin,Burgers,small,2024-06-17,27,0,,1,12,0
+R23532,Harbour Burger Bar,Marrowin,Burgers,medium,2025-10-25,7,0,2026-05-29,0,8,0
+R23600,Happy Crust,Falloby,Pizza,small,2025-01-10,11,0,2025-12-07,0,4,0
+R23805,Sunny Rolls,Wesmira,Sushi and rolls,small,2026-02-21,6,0,,0,7,0
+R24148,Andro Smash,Avelon,Burgers,medium,2026-01-30,7,1,,0,0,0
+R24171,Station Rice House,Holmsted,Sushi and rolls,small,2020-05-26,75,0,,0,12,0
+R24422,Copper Spice Room,Kalvera,Curry house,small,2023-11-28,33,0,,0,12,0
+R24566,Juniper Cafe,Avelon,Breakfast and coffee,medium,2023-11-09,34,0,,0,12,1
+R24782,Blue Door Steam Basket,Avelon,Dumplings,medium,2023-09-11,36,0,,0,12,0
+R24812,Old Mill Bakery,Pellmoor,Bakery and desserts,small,2024-01-03,27,0,2026-04-01,1,7,0
+R24825,Painted Fried Chicken,Kalvera,Chicken and wings,small,2026-02-21,6,0,,0,7,0
+R25438,Night Slice,Brakewen,Pizza,small,2024-11-03,22,0,,0,12,0
+R25720,Hilltop Chopsticks,Kalvera,Noodles and wok,small,2024-08-05,20,0,2026-04-05,0,8,0
+R25756,Noble Skewer,Avelon,Grill and kebab,small,2025-10-24,10,0,,0,11,0
+R26247,Old Mill Wok,Oskarn,Noodles and wok,medium,2025-01-06,20,0,,0,12,1
+R26473,Cedar Noodle Bar,Kalvera,Noodles and wok,medium,2023-04-24,40,0,,1,12,1
+R26561,Garden Patty,Eskarra,Burgers,small,2023-07-11,38,0,,0,12,1
+R26612,Tiny Grill House,Brennmark,Burgers,small,2022-04-24,47,0,2026-03-14,0,7,0
+R26832,Night Masala,Kalvera,Curry house,small,2025-11-24,9,0,,0,10,0
+R26894,Lucky Greens,Kalvera,Healthy bowls,small,2025-05-31,15,0,,0,12,0
+R27015,Green Manti,Jorvale,Dumplings,medium,2023-02-12,32,0,2025-10-14,0,2,0
+R27129,Black Pepper Grill House,Brennmark,Burgers,small,2024-07-10,26,0,,1,12,0
+R27261,Juniper Rice House,Brennmark,Sushi and rolls,medium,2020-05-10,66,0,2025-11-09,0,3,0
+R27315,Rooftop Buns,Halvik,Burgers,medium,2021-11-02,58,0,,0,12,0
+R27328,Green Tandoor,Marrowin,Curry house,medium,2023-12-23,32,0,,0,12,0
+R27779,Silver Pelmeni Bar,Pellmoor,Dumplings,medium,2024-06-06,27,0,,0,12,0
+R28372,Seven Rice House,Eskarra,Sushi and rolls,small,2022-09-20,47,0,,0,12,0
+R28489,Lantern Grill House,Ulmsted,Burgers,small,2023-06-03,39,0,,0,12,0
+R28675,Corner Oven,Wesmira,Pizza,small,2021-09-14,60,0,,0,12,0
+R28794,Night Mangal,Medrith,Grill and kebab,small,2023-01-28,36,0,2026-01-15,1,5,1
+R28840,Silver Chopsticks,Halvik,Noodles and wok,medium,2024-08-09,24,0,2026-08-04,0,12,1
+R29065,Hilltop Bucket,Brennmark,Chicken and wings,medium,2022-11-20,45,0,,0,12,0
+R29198,Lucky Kebab House,Eskarra,Grill and kebab,small,2023-08-23,36,0,,0,12,0
+R29297,Rooftop Pastry,Norhaven,Bakery and desserts,small,2025-01-14,20,0,,0,12,0
+R29486,Honest Sushi,Grenholt,Sushi and rolls,small,2025-12-07,9,0,,0,9,0
+R29757,Twin Greens,Halvik,Healthy bowls,small,2024-04-16,29,0,,0,12,1
+R29774,Golden Coop,Avelon,Chicken and wings,small,2022-06-20,50,0,,0,12,0
+R29828,Uncle Breakfast Club,Oskarn,Breakfast and coffee,small,2023-07-09,38,0,,0,12,0
+R29829,Red Brick Kebab House,Brennmark,Grill and kebab,small,2020-07-27,73,0,,0,12,0
+R30636,Garden Smash,Eskarra,Burgers,small,2024-04-11,29,0,,0,12,0
+R30723,Corner Chopsticks,Tarnwick,Noodles and wok,small,2026-07-26,1,0,,0,2,0
+R30854,Two Sisters Bakery,Falloby,Bakery and desserts,small,2026-04-26,4,0,,0,5,0
+R30854,Two Sisters Bakery,Falloby,Bakery and desserts,small,2026-04-26,4,0,,0,5,0
+R30875,Uncle Grill,Avelon,Grill and kebab,small,2026-04-15,5,0,,0,5,1
+R31107,Velvet Coffee,Norhaven,Breakfast and coffee,small,2024-05-12,28,0,,0,12,1
+R31131,Hidden Chopsticks,Dunmera,Noodles and wok,medium,2024-10-23,22,0,,0,12,0
+R31488,Twin Charcoal,Avelon,Grill and kebab,small,2020-10-16,70,0,2026-08-17,0,12,0
+R31500,Painted Grill House,Grenholt,Burgers,small,2020-06-24,74,0,,0,12,1
+R31538,Rustic Smash,Norhaven,Burgers,small,2024-01-23,24,0,2026-01-29,0,5,0
+R31590,Hidden Buns,Holmsted ,Burgers,small,2023-11-08,22,0,2025-09-20,0,1,0
+R31964,Morning Greens,Sundrel,Healthy bowls,small,2026-01-25,7,0,,0,8,0
+R32166,Rustic Crumbs,Ravenmot,Bakery and desserts,small,2026-03-03,6,0,,0,6,0
+R32190,Red Brick Smash,Corvane,Burgers,medium,2025-07-10,11,0,2026-06-10,0,10,1
+R32196,Harbour Cake Room,Wesmira,Bakery and desserts,medium,2023-10-04,35,0,,0,12,1
+R32224,Tiny Ramen House,Jorvale,Noodles and wok,medium,2021-07-30,61,0,,0,12,0
+R32381,Twin Skewer,Tarnwick,Grill and kebab,small,2025-04-07,10,0,2026-02-05,0,6,0
+R32480,Twin Grill House,Ulmsted,Burgers,medium,2023-10-04,35,0,,0,12,0
+R32583,White Stone Bowls,Quenza,Healthy bowls,medium,2023-04-02,41,0,,0,12,0
+R32720,Rooftop Wasabi,Ulmsted,Sushi and rolls,large,2023-05-14,40,0,,0,12,1
+R33097,Amber Smash,Wesmira ,Burgers,medium,2024-08-15,25,0,,0,12,0
+R33140,Lantern Breakfast Club,Oskarn,Breakfast and coffee,medium,2020-04-11,77,0,,0,12,2
+R33187,Hilltop Kebab House,Avelon,Grill and kebab,medium,2023-01-13,44,0,,0,12,0
+R33290,Tiny Brunch Room,Quenza,Breakfast and coffee,medium,2021-11-23,57,0,,0,12,0
+R33503,Salt and Tandoor,Kalvera,Curry house,small,2024-01-14,32,0,,0,12,0
+R33875,Brass Patty,Wesmira,Burgers,small,2023-11-21,33,0,,0,12,0
+R33920,Quiet Sweet Shop,Norhaven,Bakery and desserts,small,2025-10-17,3,0,2026-01-23,0,4,0
+R34022,Quiet Pastry,Avelon,Bakery and desserts,medium,2024-10-16,23,0,,0,12,0
+R34037,Copper Fresh Kitchen,Ravenmot,Healthy bowls,medium,2023-12-19,32,0,,0,12,0
+R34316,Silver Buns,Kalvera,Burgers,small,2026-06-14,3,0,,1,3,0
+R34425,White Stone Dough,Kalvera,Pizza,small,2018-12-09,93,0,,0,12,0
+R34465,Riverside Rolls,Dunmera,Sushi and rolls,medium,2025-04-10,17,0,,0,12,0
+R34584,Harbour Charcoal,Quenza,Grill and kebab,medium,2022-04-26,52,0,,0,12,1
+R34598,Black Pepper Dough,Brennmark,Pizza,small,2024-12-19,20,0,,0,12,0
+R34686,Amber Tandoor,Ulmsted,Curry house,small,2024-10-21,14,0,2026-01-01,0,4,0
+R34725,Harbour Dumpling House,Medrith,Dumplings,small,2023-12-28,32,0,,0,12,0
+R34753,Green Sweet Shop,Marrowin,Bakery and desserts,small,2025-09-17,11,0,,1,12,0
+R34790,Twin Taqueria,Lindessa,Tacos and burritos,medium,2024-09-02,24,0,,1,12,1
+R35045,Little Mangal,Ravenmot,Grill and kebab,medium,2025-01-30,19,0,,0,12,0
+R35190,Old Mill Buns,Wesmira,Burgers,small,2021-07-02,62,0,,0,12,0
+R35299,Noble Maki Bar,Corvane,Sushi and rolls,medium,2024-04-22,28,0,,0,12,0
+R35439,Night Wasabi,Marrowin,Sushi and rolls,small,2021-06-25,62,0,2026-08-14,0,12,0
+R35547,Painted Curry House,Lindessa,Curry house,medium,2022-12-03,45,0,,0,12,0
+R35751,Harbour Grill House,Jorvale,Burgers,medium,2023-03-13,42,0,,0,12,0
+R35953,Rustic Sweet Shop,Halvik,Bakery and desserts,large,2023-10-01,35,0,,0,12,0
+R36001,Uncle Buns,Halvik,Burgers,small,2025-12-21,8,0,,0,9,0
+R36192,Two Sisters Breakfast Club,Marrowin,Breakfast and coffee,small,2023-07-07,38,0,,0,12,0
+R36507,Old Mill Sweet Shop,Grenholt,Bakery and desserts,small,2026-03-11,6,0,,0,6,0
+R36577,Silver Crumbs,Oskarn,Bakery and desserts,medium,2023-03-11,42,0,,0,12,0
+R36586,Rooftop Grill House,Dunmera,Burgers,small,2025-10-21,10,0,,0,11,0
+R36710,Golden Maki Bar,Halvik,Sushi and rolls,small,2024-06-30,26,0,,1,12,0
+R36944,Pelto Dumplings,Kalvera,Dumplings,medium,2026-07-23,1,1,,0,0,0
+R36992,Twin Burger Bar,Halvik,Burgers,small,2022-10-18,47,0,,0,12,0
+R37098,Smoky Dumpling House,Marrowin,Dumplings,medium,2024-08-14,25,0,,0,12,1
+R37359,Two Sisters Oven,Falloby,Pizza,medium,2024-02-19,30,0,,0,12,0
+R37362,Night Pizzeria,Halvik,,small,2023-07-22,37,0,,0,12,1
+R37408,Urban Pastry,Oskarn,Bakery and desserts,small,2023-06-12,34,0,2026-04-14,0,8,0
+R37756,Silver Oven,Norhaven,Pizza,small,2024-09-19,23,0,,0,12,1
+R38000,Twin Buns,Jorvale,Burgers,medium,2022-08-22,48,0,,0,12,0
+R38350,Urban Sweet Shop,Falloby,Bakery and desserts,small,2022-08-20,48,0,,1,12,1
+R38354,Red Brick Cake Room,Brakewen,Bakery and desserts,small,2024-12-13,21,0,,0,12,0
+R38406,Riverside Charcoal,Grenholt,Grill and kebab,small,2020-10-13,71,0,,0,12,7
+R38432,Silver Skewer,Kalvera,Grill and kebab,medium,2024-11-06,22,0,,0,12,0
+R38529,Copper Patty,Wesmira,Burgers,small,2025-04-14,6,0,2025-10-11,1,2,0
+R38603,Urban Mangal,Marrowin,Grill and kebab,medium,2023-10-25,34,0,,0,12,0
+R38744,Tiny Patty,Quenza,Burgers,medium,2021-05-14,64,0,,0,12,0
+R38920,Third Street Sushi,Medrith,Sushi and rolls,small,2025-06-11,15,0,,0,12,0
+R38975,Riverside Dumpling House,Brakewen,Dumplings,small,2023-04-03,41,0,,0,12,0
+R39188,Humble Pelmeni Bar,Norhaven,Dumplings,small,2026-03-05,6,0,,0,6,0
+R39228,Brass Chopsticks,Thessmar,Noodles and wok,small,2025-06-20,14,0,,0,12,0
+R39299,Cedar Fresh Kitchen,Falloby,Healthy bowls,medium,2024-05-17,28,0,,0,12,2
+R39488,Sunny Oven,Eskarra,Pizza,large,2022-08-07,37,0,2025-09-06,0,1,0
+R39550,White Stone Maki Bar,Kalvera,Sushi and rolls,large,2025-05-03,16,0,,0,12,1
+R39603,Cedar Burrito Bar,Vardessa,Tacos and burritos,medium,2023-08-19,36,0,,0,12,1
+R39695,Hidden Manti,Jorvale,Dumplings,small,2023-01-09,40,0,2026-04-26,0,8,0
+R39845,Lucky Sushi,Jorvale,Sushi and rolls,small,2025-06-20,14,0,,0,12,0
+R40435,Two Sisters Bucket,Pellmoor,Chicken and wings,small,2023-08-11,37,0,,0,12,0
+R40671,Sunny Sushi,Vardessa,Sushi and rolls,small,2026-06-24,2,0,,0,3,0
+R41002,Brass Sushi,Wesmira,Sushi and rolls,small,2023-02-20,42,0,,0,12,0
+R41243,Honest Buns,Ravenmot,Burgers,small,2020-04-06,77,0,,0,12,8
+R41817,Twin Crust,Falloby,Pizza,small,2026-04-24,4,0,,0,5,0
+R42005,Blue Door Masala,Jorvale,Curry house,small,2021-12-01,54,0,2026-06-12,0,10,0
+R42170,Golden Oven,Thessmar,Pizza,medium,2024-09-30,23,0,,1,12,0
+R42330,Little Kebab House,Wesmira,Grill and kebab,small,2023-07-05,28,0,2025-10-23,0,2,1
+R42472,White Stone Noodle Bar,Lindessa,Noodles and wok,small,2025-02-17,18,0,,0,12,0
+R42475,White Stone Slice,Zellin,Pizza,small,2024-05-30,27,0,,0,12,0
+R42600,White Stone Rice House,Avelon,Sushi and rolls,small,2024-04-07,29,0,,0,12,0
+R42644,Rustic Sushi,Quenza,Sushi and rolls,small,2026-07-04,2,0,,1,2,0
+R42649,Amber Coop,Norhaven,Chicken and wings,small,2026-04-28,4,0,,0,5,2
+R42772,Sunny Coop,Halvik,Chicken and wings,small,2026-07-14,2,0,,0,2,0
+R42997,Two Sisters Crust,Brennmark,Pizza,medium,2022-01-10,56,0,,0,12,0
+R43378,Amber Patty,Sundrel,Burgers,medium,2023-05-08,40,0,,0,12,0
+R43439,Brass Rice House,Avelon,Sushi and rolls,small,2018-10-07,91,0,2026-04-23,0,8,0
+R43443,Amber Skewer,Grenholt,Grill and kebab,small,2026-02-24,6,0,,1,7,0
+R43478,Sunny Cake Room,Wesmira,Bakery and desserts,small,2024-07-09,26,0,,0,12,1
+R43721,Hidden Patty,Kalvera,Burgers,medium,2020-12-14,69,0,,0,12,0
+R44253,Honest Smash,Pellmoor,Burgers,medium,2022-12-20,44,0,,0,12,0
+R44499,Wild Fresh Kitchen,Kalvera,Healthy bowls,medium,2018-03-19,102,0,,1,12,0
+R44544,Smoky Burger Bar,Falloby,Burgers,small,2025-06-02,15,0,,0,12,0
+R44610,Wild Tandoor,Ravenmot,Curry house,small,2022-11-24,37,0,2025-12-25,0,4,0
+R44742,Black Pepper Ramen House,Halvik,Noodles and wok,small,2026-08-04,1,0,,0,1,0
+R44932,Little Hen House,Wesmira,Chicken and wings,small,2023-09-05,27,0,2025-12-09,1,4,1
+R44940,Noble Sushi,Kalvera,Sushi and rolls,medium,2025-06-19,14,0,,0,12,0
+R44948,Hilltop Taqueria,Thessmar,Tacos and burritos,small,2022-12-02,45,0,,1,12,4
+R45027,Paper Cantina,Eskarra,Tacos and burritos,small,2026-01-07,8,0,,0,8,6
+R45063,Painted Pelmeni Bar,Vardessa,Dumplings,medium,2023-02-07,43,0,,0,12,0
+R45152,Silver Noodle Bar,Avelon,Noodles and wok,small,2025-03-30,16,0,2026-08-10,0,12,0
+R45171,Golden Sprout,Kalvera,Healthy bowls,small,2025-04-11,5,0,2025-09-06,0,1,1
+R45442,Little Buns,Falloby,Burgers,small,2024-05-03,28,0,,0,12,1
+R45773,Noble Roastery,Pellmoor,Breakfast and coffee,small,2023-08-19,36,0,,0,12,0
+R46006,Crooked Coop,Norhaven ,Chicken and wings,small,2024-05-06,28,0,,0,12,4
+R46233,Hilltop Ramen House,Kalvera,Noodles and wok,small,2025-01-13,18,0,2026-07-05,0,11,0
+R46306,Sunny Rice House,Eskarra,Sushi and rolls,small,2021-06-21,53,0,2025-11-28,0,3,0
+R46757,Happy Sushi,Halvik,Sushi and rolls,small,2023-11-02,34,0,,0,12,0
+R46829,Seven Coop,Dunmera,Chicken and wings,large,2023-03-07,42,0,,0,12,1
+R46887,Night Buns,Tarnwick,Burgers,small,2026-07-07,2,0,,0,2,0
+R46909,Station Crumbs,Kalvera,Bakery and desserts,medium,2023-11-07,34,0,,1,12,0
+R47069,Velvet Roastery,Marrowin,Breakfast and coffee,medium,2022-05-08,52,0,,0,12,0
+R47162,Lantern Rolls,Jorvale,Sushi and rolls,medium,2023-02-06,43,0,,0,12,0
+R47232,Rooftop Brunch Room,Avelon,Breakfast and coffee,medium,2024-12-04,21,0,,0,12,0
+R47371,Sunny Broth,Eskarra,Noodles and wok,small,2025-01-31,19,0,,0,12,0
+R47456,Juniper Grill House,Brakewen,Burgers,medium,2026-07-06,2,0,,0,2,0
+R47619,Crooked Brunch Room,Dunmera,Breakfast and coffee,small,2021-08-20,60,0,,0,12,0
+R48144,Urban Ramen House,Marrowin,Noodles and wok,medium,2021-05-30,63,0,,0,12,0
+R48169,Tiny Smash,castrel,Burgers,medium,2023-06-21,32,0,2026-02-05,0,6,1
+R48298,Morli Curry Box,Avelon,,medium,2025-06-19,14,1,,0,0,0
+R48305,Harbour Kebab House,Avelon,Grill and kebab,small,2022-05-05,52,0,,0,12,0
+R48505,Urban Crust,Oskarn,Pizza,medium,2024-04-07,29,0,,0,12,0
+R48771,Sunny Dough,Kalvera,Pizza,small,2023-07-21,36,0,2026-08-01,0,11,0
+R48792,Harbour Chopsticks,Quenza,Noodles and wok,medium,2025-01-17,19,0,,0,12,1
+R48945,Noble Fried Chicken,Kalvera,Chicken and wings,small,2025-04-27,16,0,,0,12,1
+R49266,Third Street Salsa House,Kalvera,Tacos and burritos,medium,2024-08-31,24,0,,0,12,2
+R49288,Green Maki Bar,Kalvera,Sushi and rolls,small,2025-05-19,15,0,,0,12,1
+R49722,Hidden Grill,Tarnwick,Grill and kebab,small,2023-11-29,33,0,,0,12,0
+R49813,Third Street Rolls,Pellmoor,Sushi and rolls,small,2026-01-08,8,0,,0,8,0
+R49886,Riverside Crust,Dunmera,Pizza,small,2017-05-19,112,0,2026-08-31,0,12,0
+R49925,Red Brick Mangal,Sundrel,Grill and kebab,small,2022-07-31,49,0,,0,12,1
+R50228,Lucky Crust,Jorvale,Pizza,small,2024-10-09,23,0,,0,12,0
+R50243,Honest Wasabi,Falloby,Sushi and rolls,small,2023-09-15,36,0,,0,12,0
+R50757,Happy Spice Room,Marrowin,Curry house,small,2022-07-29,49,0,,0,12,0
+R50919,Blue Door Noodle Bar,Medrith,Noodles and wok,small,2024-01-21,31,0,,0,12,0
+R50927,Old Mill Skewer,Brennmark,Grill and kebab,small,2024-09-25,18,0,2026-03-28,0,7,0
+R51068,Mama Crumbs,Kalvera,Bakery and desserts,small,2022-09-01,48,0,,0,12,0
+R51206,Quiet Masala,Pellmoor,Curry house,medium,2026-02-23,6,0,,0,7,0
+R51352,Urban Sprout,Brennmark,Healthy bowls,medium,2019-09-25,77,0,2026-02-27,1,6,0
+R51387,Rooftop Charcoal,Ravenmot,Grill and kebab,small,2022-08-14,49,0,,0,12,0
+R51658,Brass Curry House,Quenza,Curry house,medium,2026-05-31,3,0,,0,4,0
+R51784,Station Mangal,Avelon,Grill and kebab,small,2026-02-15,7,0,,0,7,3
+R51795,Cedar Oven,Norhaven,Pizza,small,2024-09-30,21,0,2026-06-26,0,10,0
+R52188,Silver Dumpling House,Ulmsted,Dumplings,small,2022-10-09,47,0,,0,12,0
+R52393,Lantern Charcoal,Pellmoor,Grill and kebab,small,2026-02-20,6,0,,0,7,0
+R52536,Lantern Rice House,Brennmark,Sushi and rolls,medium,2022-12-23,44,0,,0,12,0
+R52700,Morning Dough,Avelon,Pizza,small,2022-06-25,50,0,,0,12,0
+R52995,Smoky Pastry,Vardessa,Bakery and desserts,medium,2023-01-06,44,0,,0,12,1
+R53523,Morning Maki Bar,Brennmark,Sushi and rolls,small,2026-01-02,8,0,,0,8,0
+R53547,Paper Brunch Room,Kalvera,Breakfast and coffee,small,2022-09-20,47,0,,0,12,0
+R53747,White Stone Greens,Brennmark,Healthy bowls,small,2025-10-13,11,0,,0,11,1
+R53977,Riverside Wings,Marrowin,Chicken and wings,small,2026-06-06,3,0,,0,3,0
+R54441,Cedar Smash,Quenza,Burgers,small,2023-02-17,36,0,2026-02-13,0,6,0
+R54531,Seven Crust,Jorvale,Pizza,small,2022-12-18,40,0,2026-04-30,0,8,0
+R54634,Twin Noodle Bar,Marrowin,Noodles and wok,medium,2024-07-20,25,0,,0,12,1
+R54725,Market Mangal,Avelon,Grill and kebab,small,2024-08-09,25,0,,0,12,0
+R54740,Velvet Skewer,Brennmark,Grill and kebab,small,2023-02-01,43,0,,0,12,0
+R54752,Morning Charcoal,Wesmira,Grill and kebab,small,2024-05-20,23,0,2026-04-22,0,8,0
+R54923,Rooftop Spice Room,Brennmark,Curry house,small,2019-11-02,82,0,,0,12,0
+R54927,Kasumi Roll Factory,Kalvera,Sushi and rolls,medium,2025-12-09,9,1,,0,0,0
+R54965,Sunny Charcoal,Avelon,Grill and kebab,small,2024-12-21,20,0,,0,12,2
+R55094,Black Pepper Sushi,Avelon,Sushi and rolls,small,2022-05-08,52,0,,1,12,5
+R55113,Black Pepper Pelmeni Bar,Tarnwick,Dumplings,small,2024-04-24,28,0,,0,12,1
+R55151,Golden Grill House,Kalvera,Burgers,small,2023-02-05,31,0,2025-09-09,0,1,0
+R55320,Twin Cafe,Castrel,Breakfast and coffee,medium,2024-01-21,31,0,,0,12,0
+R55403,Painted Bowls,Sundrel,Healthy bowls,small,2026-01-14,8,0,,0,8,2
+R55462,Noble Tortilla,Medrith,Tacos and burritos,small,2022-12-20,44,0,,0,12,0
+R55463,Lucky Salad Bar,Avelon,Healthy bowls,medium,2026-01-29,7,0,,0,8,0
+R55537,Smoky Taqueria,Sundrel,Tacos and burritos,medium,2024-12-03,21,0,,0,12,0
+R55683,Painted Sushi,Jorvale,Sushi and rolls,small,2023-05-06,37,0,2026-06-05,0,10,0
+R55773,Harbour Slice,Castrel,Pizza,small,2021-12-17,51,0,2026-03-02,1,7,0
+R55824,Golden Tortilla,Medrith,Tacos and burritos,small,2020-10-25,70,0,,0,12,0
+R55969,Salt and Oven,Kalvera,Pizza,small,2022-02-22,54,0,,0,12,0
+R56322,Third Street Oven,Sundrel,Pizza,small,2025-11-03,1,0,2025-12-16,0,2,0
+R56338,Honest Dumpling House,Avelon,Dumplings,small,2024-05-18,28,0,,0,12,0
+R56348,Riverside Patty,Marrowin,Burgers,small,2023-06-16,39,0,,0,12,0
+R56408,Paper Coffee,Oskarn,Breakfast and coffee,medium,2020-09-13,72,0,,0,12,0
+R56602,Little Crust,Falloby,Pizza,small,2026-05-04,4,0,,0,4,0
+R56691,White Stone Buns,Istrana,Burgers,small,2021-04-29,61,0,2026-06-11,0,10,0
+R56747,Red Brick Oven,Halvik,Pizza,small,2024-12-15,21,0,,0,12,0
+R56780,Happy Burger Bar,Ravenmot,Burgers,small,2025-03-01,18,0,,0,12,0
+R56990,Blue Door Fried Chicken,Norhaven,Chicken and wings,small,2025-05-18,15,0,,0,12,3
+R57016,Happy Sprout,Avelon,Healthy bowls,medium,2026-07-24,1,0,,0,2,0
+R57202,Rustic Bucket,Dunmera,Chicken and wings,medium,2022-11-09,46,0,,1,12,0
+R57455,Uncle Burger Bar,Pellmoor,Burgers,small,2023-02-12,43,0,,0,12,0
+R57901,Silver Brunch Room,Holmsted,Breakfast and coffee,small,2024-11-24,9,0,2025-09-07,0,1,0
+R58139,Wandering Hen House,Quenza,Chicken and wings,small,2025-02-07,19,0,,0,12,0
+R58160,Third Street Wok,Halvik,Noodles and wok,medium,2022-08-26,48,0,,0,12,0
+R58498,Mama Sprout,Castrel,Healthy bowls,medium,2021-06-14,55,0,2025-12-29,0,4,0
+R58674,Blue Door Taqueria,Corvane,Tacos and burritos,small,2025-01-24,19,0,,0,12,1
+R58739,Corner Skewer,Wesmira,Grill and kebab,small,2026-07-13,2,0,,0,2,0
+R58776,Black Pepper Pizzeria,Falloby,Pizza,small,2021-08-04,61,0,,0,12,1
+R59008,Mama Sushi,Falloby,Sushi and rolls,medium,2024-02-23,30,0,,0,12,0
+R59084,Rustic Buns,Marrowin,Burgers,small,2023-03-31,41,0,,0,12,0
+R59088,Old Mill Rolls,Holmsted,Sushi and rolls,small,2020-06-09,75,0,,0,12,0
+R59228,Red Brick Pizzeria,Brennmark,Pizza,small,2024-06-03,27,0,,0,12,0
+R59352,Mama Tortilla,Sundrel,Tacos and burritos,small,2025-01-27,13,0,2026-02-23,0,6,0
+R59357,Velvet Wings,Oskarn,Chicken and wings,medium,2023-12-10,33,0,,0,12,0
+R59368,Hilltop Pizzeria,Marrowin,Pizza,medium,2025-11-27,9,0,,0,10,0
+R59490,Morning Wasabi,Falloby,Sushi and rolls,small,2026-01-23,7,0,,0,8,0
+R59491,Cedar Charcoal,Jorvale,Grill and kebab,small,2024-04-15,29,0,,0,12,1
+R59569,Green Hen House,Avelon,Chicken and wings,small,2024-12-25,20,0,,0,12,0
+R59935,Happy Fried Chicken,Quenza,Chicken and wings,small,2024-02-05,29,0,2026-07-18,1,11,0
+R60022,Rooftop Grill,Tarnwick,Grill and kebab,small,2023-04-27,40,0,,0,12,1
+R60429,Harbour Cafe,Oskarn,Breakfast and coffee,medium,2023-10-17,35,0,,0,12,0
+R60621,Sunny Slice,Lindessa,Pizza,small,2023-05-26,39,0,,0,12,0
+R61002,White Stone Charcoal,Brennmark,Grill and kebab,medium,2022-10-02,47,0,,1,12,0
+R61031,Salt and Tortilla,Kalvera,Tacos and burritos,large,2023-11-26,33,0,,0,12,0
+R61124,Happy Greens,Tarnwick,Healthy bowls,medium,2023-10-13,35,0,,0,12,1
+R61315,Twin Slice,Brennmark,Pizza,small,2026-03-09,6,0,,1,6,0
+R61610,Seven Patty,Quenza,Burgers,small,2021-06-18,54,0,2025-12-21,0,4,0
+R61639,Market Sprout,Kalvera,Healthy bowls,small,2022-12-18,39,0,2026-03-05,0,7,0
+R61644,Quilo Chicken,Avelon,Chicken and wings,medium,2025-10-23,10,1,,0,0,0
+R61784,Quiet Wasabi,Norhaven,Sushi and rolls,small,2026-07-09,2,0,,0,2,0
+R61807,Copper Burger Bar, Jorvale,Burgers,small,2021-09-05,60,0,,0,12,0
+R62012,Hidden Roastery,Avelon,Breakfast and coffee,medium,2026-02-24,6,0,,0,7,0
+R62023,Third Street Dough,Oskarn,Pizza,small,2024-05-10,18,0,2025-11-07,0,3,0
+R62048,Golden Sweet Shop,Vardessa,Bakery and desserts,small,2024-08-26,24,0,,0,12,0
+R62129,Old Mill Pizzeria,Pellmoor,Pizza,small,2025-11-07,10,0,,0,10,0
+R62320,Station Wings,Halvik,,small,2023-12-06,33,0,,0,12,0
+R62612,Brass Maki Bar,Kalvera,Sushi and rolls,small,2022-06-26,50,0,,0,12,0
+R62759,Nuvio Noodles,Kalvera,Noodles and wok,medium,2026-04-23,4,1,,0,0,0
+R62836,Lucky Sweet Shop,Grenholt,Bakery and desserts,medium,2023-07-28,37,0,,0,12,0
+R63659,Seven Coffee,Dunmera,Breakfast and coffee,medium,2025-04-01,17,0,,0,12,0
+R63803,Black Pepper Breakfast Club,Halvik,Breakfast and coffee,medium,2024-11-18,21,0,,0,12,0
+R64016,Corner Burger Bar,Eskarra,Burgers,small,2026-06-19,2,0,,0,3,0
+R64110,Humble Wasabi,Medrith,Sushi and rolls,medium,2021-03-25,65,0,,1,12,1
+R64165,Quiet Pelmeni Bar,Ravenmot,Dumplings,medium,2020-07-21,73,0,,0,12,0
+R64346,Twin Wok,Jorvale,Noodles and wok,medium,2025-10-15,11,0,,1,11,0
+R64365,Golden Kebab House,Oskarn,Grill and kebab,medium,2024-12-26,20,0,,1,12,0
+R64381,Lucky Fried Chicken,Tarnwick,Chicken and wings,small,2025-05-22,15,0,,0,12,0
+R64412,Noble Kebab House,Eskarra,Grill and kebab,medium,2024-06-17,25,0,2026-07-13,0,11,1
+R64653,Salt and Slice,Sundrel,Pizza,small,2025-03-11,10,0,2026-01-05,0,5,0
+R64828,Quiet Oven,Zellin,Pizza,small,2020-04-02,77,0,,0,12,0
+R65561,Urban Kebab House,Marrowin,Grill and kebab,small,2023-11-13,34,0,,1,12,0
+R65785,Urban Buns,Marrowin,Burgers,small,2024-02-27,30,0,,0,12,0
+R65842,Hilltop Skewer,Quenza,Grill and kebab,small,2025-12-11,5,0,2026-05-10,0,6,0
+R65919,Noble Coop,Marrowin,Chicken and wings,small,2022-09-15,48,0,,0,12,0
+R66221,Sunny Buns,Avelon,Burgers,small,2024-10-30,22,0,,0,12,0
+R66293,Green Slice,Brennmark,Pizza,small,2026-04-16,5,0,,0,5,0
+R66311,Juniper Chopsticks,Castrel,Noodles and wok,medium,2026-03-14,6,0,,0,6,0
+R66328,Garden Breakfast Club,Vardessa,Breakfast and coffee,small,2021-07-04,62,0,,0,12,1
+R66333,Crooked Ramen House,Falloby,Noodles and wok,small,2024-11-30,21,0,,0,12,0
+R66572,Harbour Smash,Ravenmot,Burgers,small,2026-01-04,8,0,,0,8,0
+R67249,Salt and Pastry,Oskarn ,Bakery and desserts,small,2024-06-18,26,0,,0,12,0
+R67377,Salt and Smash,Quenza,Burgers,small,2021-09-02,52,0,2025-12-31,0,4,0
+R67516,Hilltop Oven,Avelon,Pizza,small,2025-01-06,20,0,,0,12,0
+R67525,Noble Mangal,Kalvera,Grill and kebab,small,2024-07-23,25,0,,0,12,0
+R67768,Two Sisters Sweet Shop,Avelon,Bakery and desserts,small,2024-04-04,20,0,2025-11-18,0,3,0
+R68026,Black Pepper Kebab House,Brennmark,Grill and kebab,small,2025-01-25,19,0,,0,12,6
+R68058,Blue Door Coop,Jorvale,Chicken and wings,medium,2023-04-29,40,0,,0,12,0
+R68106,Smoky Wasabi,Dunmera,Sushi and rolls,medium,2025-10-11,11,0,,0,11,1
+R68430,Quiet Cake Room,Wesmira,Bakery and desserts,small,2024-05-24,27,0,,0,12,0
+R68492,Quiet Breakfast Club,Kalvera,Breakfast and coffee,small,2024-06-04,26,0,2026-08-02,1,12,1
+R68495,Green Brunch Room,Eskarra,Breakfast and coffee,small,2024-07-29,25,0,,0,12,0
+R68630,Rooftop Oven,Jorvale,Pizza,medium,2024-12-27,20,0,,0,12,1
+R68881,Juniper Oven,Avelon,Pizza,medium,2023-03-12,42,0,,0,12,0
+R68891,Hidden Taqueria,Grenholt,Tacos and burritos,medium,2023-05-09,40,0,,0,12,0
+R69131,Station Grill,Castrel,Grill and kebab,medium,2024-10-08,23,0,,0,12,1
+R69197,Little Tandoor,Jorvale,Curry house,small,2021-11-26,57,0,,0,12,0
+R69293,White Stone Bakery,Ulmsted,Bakery and desserts,medium,2024-10-06,23,0,,0,12,1
+R69315,Tiny Fried Chicken,Marrowin,Chicken and wings,small,2023-08-17,37,0,,0,12,0
+R69349,Salt and Kebab House,Brennmark,Grill and kebab,medium,2022-12-07,45,0,,0,12,0
+R69427,Quiet Patty,Avelon,Burgers,small,2021-10-02,59,0,,0,12,0
+R69451,Rooftop Dough,Istrana,Pizza,small,2023-11-16,24,0,2025-11-02,0,3,0
+R69653,Noble Patty,Vardessa,Burgers,small,2026-01-17,7,0,,0,8,0
+R69687,Uncle Mangal,Norhaven,Grill and kebab,medium,2025-03-07,18,0,,1,12,0
+R69688,Sunny Skewer,Pellmoor,Grill and kebab,medium,2025-09-23,3,0,2025-12-11,0,4,0
+R69831,Lantern Kebab House,Ulmsted,Grill and kebab,small,2026-05-09,4,0,,0,4,0
+R70052,Paper Taqueria,Avelon,Tacos and burritos,medium,2024-01-30,31,0,,0,12,0
+R70078,Juniper Dough,Falloby,Pizza,small,2022-08-03,49,0,,0,12,0
+R70220,Noble Naan Stop,Castrel,Curry house,small,2023-02-21,42,0,,0,12,2
+R70248,Painted Buns,Oskarn,Burgers,small,2022-11-22,35,0,2025-11-02,0,3,0
+R70262,Tiny Wok,Quenza ,Noodles and wok,small,2025-06-15,15,0,,0,12,0
+R70417,Harbour Buns,Wesmira,Burgers,medium,2024-03-24,29,0,,0,12,3
+R70737,Hidden Burrito Bar,Halvik,Tacos and burritos,small,2026-04-15,5,0,,1,5,0
+R70779,Blue Door Pizzeria,Quenza,Pizza,medium,2024-06-12,27,0,,1,12,1
+R71658,White Stone Brunch Room,Avelon,Breakfast and coffee,small,2022-06-17,48,0,2026-05-31,0,9,0
+R71874,Garden Kebab House,Kalvera ,Grill and kebab,small,2022-03-26,53,0,,0,12,1
+R72027,Harbour Fresh Kitchen,Tarnwick,Healthy bowls,small,2023-06-18,39,0,,1,12,0
+R72496,Two Sisters Sprout,Avelon,Healthy bowls,small,2024-09-22,23,0,,0,12,0
+R73036,Tiny Hen House,Kalvera,Chicken and wings,small,2025-10-09,7,0,2026-05-08,0,8,0
+R73086,Brass Mangal,Oskarn,Grill and kebab,small,2024-09-29,12,0,2025-10-10,0,2,0
+R73127,Uncle Crust,Wesmira,Pizza,medium,2021-07-05,62,0,,0,12,0
+R73416,Twin Fresh Kitchen,Halvik,Healthy bowls,small,2023-02-15,36,0,2026-02-22,0,6,0
+R74015,Corner Wings,Corvane,Chicken and wings,small,2024-08-08,14,0,2025-09-26,0,1,0
+R74090,Humble Smash,Yarrowin,Burgers,small,2025-11-01,10,0,,0,10,0
+R74147,Third Street Broth,Falloby,Noodles and wok,small,2023-01-24,43,0,,0,12,0
+R74494,White Stone Chopsticks,Ulmsted,Noodles and wok,small,2022-04-24,52,0,,0,12,0
+R74679,Lantern Oven,Castrel,Pizza,small,2021-06-04,63,0,,0,12,1
+R74768,Copper Slice,Yarrowin,Pizza,medium,2024-02-09,31,0,,0,12,0
+R74844,Black Pepper Spice Room,Wesmira,Curry house,medium,2024-10-27,22,0,,0,12,0
+R74999,Corner Kebab House,Grenholt,Grill and kebab,medium,2025-07-18,13,0,,0,12,0
+R75201,Lucky Wasabi,Castrel,Sushi and rolls,medium,2021-10-18,59,0,,0,12,0
+R75268,Happy Oven,Quenza,Pizza,small,2020-12-25,68,0,,0,12,0
+R75660,Noble Bakery,Dunmera,Bakery and desserts,small,2026-06-12,3,0,,0,3,0
+R75902,Honest Crumbs,Brennmark,,small,2024-04-19,28,0,,1,12,2
+R75908,Tarsa Wings,Kalvera,Chicken and wings,medium,2025-01-03,20,1,,0,0,0
+R76276,Brindo Burger Lab,Kalvera,Burgers,medium,2025-09-16,12,1,,0,0,0
+R76437,Juniper Wings,Norhaven,Chicken and wings,small,2024-06-30,17,0,2025-12-07,0,4,0
+R76495,Juniper Wasabi,Yarrowin,Sushi and rolls,small,2022-07-20,49,0,,0,12,0
+R76766,Two Sisters Hen House,Marrowin,Chicken and wings,small,2026-01-26,7,0,,0,8,0
+R76824,Black Pepper Charcoal, Avelon,Grill and kebab,small,2024-09-22,23,0,,0,12,0
+R76920,Silver Slice,Tarnwick,Pizza,small,2026-07-06,2,0,,0,2,0
+R77035,Salt and Fried Chicken,Kalvera,Chicken and wings,small,2026-01-19,7,0,,1,8,2
+R77606,Urban Wings,Medrith,Chicken and wings,small,2023-02-04,40,0,2026-05-28,0,9,0
+R77629,Lucky Wok,Wesmira,Noodles and wok,small,2024-12-21,20,0,,0,12,1
+R78013,Corner Cafe,Oskarn,Breakfast and coffee,small,2024-10-16,19,0,2026-05-31,0,9,0
+R78103,Two Sisters Dough,Grenholt,Pizza,small,2025-06-22,13,0,2026-07-08,0,11,0
+R78223,Urban Broth,Jorvale,Noodles and wok,small,2025-06-22,14,0,,0,12,0
+R78246,Smoky Buns,Falloby,Burgers,small,2024-04-04,29,0,,0,12,0
+R78486,Juniper Roastery,Dunmera,Breakfast and coffee,small,2024-01-07,21,0,2025-10-03,1,2,0
+R78504,White Stone Kebab House,Avelon,Grill and kebab,small,2023-07-07,38,0,,0,12,0
+R78798,Lucky Bakery,Avelon,Bakery and desserts,small,2024-03-03,30,0,,0,12,0
+R78988,Uncle Chopsticks,Zellin,Noodles and wok,small,2026-02-11,7,0,,1,7,0
+R79019,Copper Sprout,Marrowin,Healthy bowls,small,2025-02-22,18,0,,0,12,0
+R79055,Crooked Salad Bar,Jorvale,Healthy bowls,medium,2024-06-05,27,0,,1,12,0
+R79603,Zafra Tacos,Avelon,Tacos and burritos,medium,2024-10-05,23,1,,0,0,0
+R79859,Station Smash,Kalvera,Burgers,small,2023-01-08,44,0,,0,12,0
+R79968,Amber Wings,Avelon,Chicken and wings,large,2024-09-13,20,0,2026-05-07,1,9,0
+R80103,Rustic Patty,Marrowin,Burgers,small,2023-11-06,34,0,,0,12,0
+R80375,Hidden Crust,Grenholt,Pizza,small,2023-10-09,35,0,,0,12,1
+R80456,Blue Door Grill House,Kalvera,Burgers,medium,2025-02-28,18,0,,1,12,4
+R80928,Hidden Bucket,Quenza,Chicken and wings,small,2021-11-08,51,0,2026-02-14,0,6,0
+R81054,Hidden Pizzeria,BRAKEWEN,Pizza,medium,2025-05-08,16,0,,1,12,0
+R81084,Wild Chopsticks,Marrowin,Noodles and wok,small,2021-09-18,60,0,,0,12,0
+R81098,Wild Tortilla,Falloby,Tacos and burritos,small,2023-12-30,29,0,2026-06-04,0,10,0
+R81286,Mama Chopsticks,Zellin,Noodles and wok,medium,2023-02-25,42,0,,0,12,0
+R81408,Honest Rolls,Yarrowin,Sushi and rolls,small,2021-03-25,65,0,,0,12,0
+R81465,Quiet Bakery,Kalvera,Bakery and desserts,medium,2023-03-31,30,0,2025-09-25,0,1,0
+R81475,Lucky Skewer,Ulmsted,Grill and kebab,medium,2025-11-14,10,0,,0,10,0
+R81494,Copper Roastery,Norhaven,Breakfast and coffee,small,2025-01-11,20,0,,0,12,0
+R81546,Seven Bakery,Grenholt,Bakery and desserts,medium,2025-12-31,8,0,,0,9,0
+R81570,Harbour Roastery, Holmsted,Breakfast and coffee,medium,2021-12-04,57,0,,0,12,7
+R81576,Black Pepper Roastery,Falloby,Breakfast and coffee,small,2024-08-26,24,0,,0,12,0
+R81668,Corner Pelmeni Bar,Lindessa,Dumplings,large,2023-11-19,33,0,,1,12,1
+R82236,Velvet Ramen House,Wesmira,Noodles and wok,small,2022-07-29,49,0,,1,12,0
+R82443,Cedar Bakery,Zellin,Bakery and desserts,small,2024-07-09,26,0,,0,12,0
+R83027,Seven Maki Bar,Avelon,Sushi and rolls,small,2026-05-16,4,0,,0,4,0
+R83096,Market Skewer,Kalvera,Grill and kebab,small,2026-02-04,7,0,,0,7,0
+R83384,Noble Rolls,Halvik,Sushi and rolls,medium,2023-10-24,34,0,,1,12,0
+R83406,Noble Chopsticks,Ravenmot,Noodles and wok,medium,2025-02-21,18,0,,0,12,0
+R83412,Third Street Salad Bar,Lindessa,Healthy bowls,medium,2022-02-12,55,0,,0,12,0
+R83523,Brass Oven,Eskarra,Pizza,medium,2022-09-25,47,0,,0,12,2
+R83529,Garden Slice,Sundrel,Pizza,small,2023-09-06,36,0,,0,12,0
+R83570,Wild Smash,Kalvera,Burgers,small,2023-01-12,44,0,,0,12,6
+R83666,Happy Burrito Bar,Dunmera,Tacos and burritos,small,2025-03-22,17,0,,1,12,0
+R83747,Twin Wings,Brennmark,Chicken and wings,small,2025-11-02,10,0,,0,10,0
+R83825,Salt and Spice Room,Dunmera,Curry house,small,2023-02-01,43,0,,0,12,0
+R83835,Cedar Pastry,Castrel,Bakery and desserts,large,2025-07-24,13,0,,1,12,0
+R83872,Seven Wok,Norhaven,Noodles and wok,small,2026-03-29,5,0,,0,6,0
+R83888,Twin Fried Chicken,Quenza,Chicken and wings,medium,2022-03-31,53,0,,0,12,0
+R84080,Two Sisters Slice,Wesmira,Pizza,small,2019-04-10,85,0,2026-05-15,0,9,0
+R84496,Honest Sprout,Brennmark,Healthy bowls,small,2024-07-31,25,0,,0,12,0
+R84650,Third Street Tortilla,Kalvera,Tacos and burritos,small,2024-02-25,25,0,2026-03-17,0,7,0
+R84770,Velvet Rice House,Dunmera,Sushi and rolls,small,2025-10-08,11,0,,0,11,1
+R85215,Silver Cake Room,Quenza,Bakery and desserts,small,2023-05-12,40,0,,0,12,2
+R85403,Noble Smash,Castrel,Burgers,medium,2025-09-25,11,0,,1,12,4
+R85583,Tiny Kebab House,Jorvale,Grill and kebab,small,2020-05-15,76,0,,0,12,4
+R85852,Red Brick Grill,Holmsted,Grill and kebab,medium,2024-08-21,24,0,,0,12,0
+R85952,Corner Pizzeria,Falloby,Pizza,small,2021-12-06,57,0,,1,12,0
+R86266,Green Cafe,Quenza,Breakfast and coffee,small,2025-06-06,15,0,,0,12,1
+R86328,Blue Door Rolls,Medrith,Sushi and rolls,small,2026-01-21,6,0,2026-08-03,0,8,0
+R86430,Morning Wok,Tarnwick,Noodles and wok,medium,2024-08-05,25,0,,0,12,0
+R86531,Happy Coop,Halvik,Chicken and wings,medium,2025-11-02,5,0,2026-04-03,0,6,0
+R86666,Tiny Oven,Quenza,Pizza,medium,2024-05-23,27,0,,0,12,0
+R86734,Green Sushi,Brennmark,Sushi and rolls,small,2022-09-01,48,0,,0,12,4
+R86919,Happy Wasabi,Kalvera,Sushi and rolls,small,2026-01-02,8,0,,0,8,0
+R87118,Mama Burrito Bar,Jorvale,Tacos and burritos,small,2023-10-15,35,0,,1,12,0
+R87217,Station Grill House,Grenholt,Burgers,small,2024-05-11,28,0,,0,12,1
+R87467,Urban Coffee,Castrel,Breakfast and coffee,medium,2024-02-08,31,0,,0,12,0
+R87615,Station Fresh Kitchen, Kalvera,Healthy bowls,small,2026-04-06,5,0,,0,5,0
+R87802,Riverside Smash,Tarnwick,Burgers,medium,2019-06-30,86,0,,0,12,0
+R87864,Seven Burrito Bar,Norhaven,Tacos and burritos,small,2024-04-29,28,0,,0,12,0
+R87883,Seven Ramen House,PELLMOOR,Noodles and wok,small,2020-04-26,76,0,,0,12,0
+R87884,Brass Grill House,Dunmera,Burgers,medium,2023-10-18,35,0,,0,12,0
+R87907,Red Brick Dough,Tarnwick,Pizza,small,2025-09-12,12,0,,0,12,0
+R87915,Noble Burrito Bar,Kalvera,Tacos and burritos,medium,2025-02-27,18,0,,0,12,0
+R88333,Morning Steam Basket,Vardessa,Dumplings,medium,2023-06-06,39,0,,0,12,0
+R88410,Happy Coffee,Quenza,Breakfast and coffee,medium,2024-11-17,21,0,,0,12,0
+R88547,Two Sisters Buns,Brennmark,Burgers,small,2025-02-06,19,0,,0,12,0
+R88667,Night Burger Bar,Ravenmot,Burgers,small,2025-01-16,20,0,,1,12,1
+R88678,Honest Maki Bar,Marrowin,Sushi and rolls,small,2025-05-05,16,0,,0,12,1
+R89118,Urban Slice,Vardessa,Pizza,medium,2023-03-20,41,0,,0,12,0
+R89315,Green Dough,Kalvera,Pizza,small,2024-08-31,24,0,,0,12,0
+R89404,Amber Manti,Halvik,Dumplings,small,2023-09-28,35,0,,0,12,0
+R89572,Red Brick Bucket,Quenza,Chicken and wings,small,2023-05-21,39,0,,0,12,1
+R89617,Little Broth,Istrana,,small,2022-07-22,49,0,,0,12,0
+R89810,Black Pepper Grill,Avelon,Grill and kebab,small,2023-11-05,34,0,,0,12,0
+R89868,Twin Rice House,Halvik,Sushi and rolls,small,2025-05-18,14,0,2026-07-22,0,11,0
+R89985,Rustic Grill House,Thessmar,Burgers,small,2024-03-14,30,0,,0,12,0
+R90146,Riverside Grill House,Falloby,Burgers,small,2023-02-28,42,0,,0,12,0
+R90455,Lantern Brunch Room,Quenza,Breakfast and coffee,medium,2021-11-30,57,0,,1,12,0
+R90570,Salt and Crust,Kalvera,Pizza,medium,2025-12-31,8,0,,0,9,4
+R90634,Mama Coop,Avelon,Chicken and wings,small,2026-07-18,1,0,,0,2,0
+R90803,Velmo Bowls,Kalvera,Healthy bowls,medium,2024-09-06,24,1,,0,0,0
+R90836,Rustic Coop,Tarnwick,Chicken and wings,medium,2024-04-18,28,0,,0,12,1
+R90956,Hidden Burger Bar,Halvik,Burgers,small,2025-05-07,15,0,2026-07-25,0,11,0
+R91218,Smoky Crumbs,Ravenmot,Bakery and desserts,large,2023-10-08,35,0,,0,12,1
+R91546,Golden Wok,Castrel,Noodles and wok,small,2019-05-12,88,0,,0,12,0
+R91610,Third Street Taqueria,kalvera,Tacos and burritos,medium,2023-11-29,33,0,,0,12,0
+R91704,Harbour Rice House,Lindessa,Sushi and rolls,medium,2024-02-08,31,0,,0,12,0
+R91777,Hidden Naan Stop,Falloby,Curry house,small,2024-05-18,28,0,,0,12,0
+R91833,Lucky Dough,Kalvera,Pizza,small,2026-02-07,7,0,,0,7,0
+R92087,Corner Crust,Corvane,Pizza,small,2017-08-26,108,0,,0,12,0
+R92166,Paper Oven,Marrowin,Pizza,medium,2022-11-15,46,0,,1,12,4
+R92212,Third Street Noodle Bar,Wesmira,Noodles and wok,small,2021-08-08,58,0,2026-05-23,0,9,0
+R92258,Hilltop Naan Stop,Corvane,Curry house,small,2024-11-10,22,0,,1,12,0
+R92430,Hidden Skewer,Istrana,Grill and kebab,small,2021-12-04,57,0,,0,12,0
+R92977,Third Street Pizzeria,Jorvale,Pizza,small,2026-07-31,1,0,,0,2,0
+R93261,Happy Buns,Brakewen,Burgers,small,2021-12-09,57,0,,0,12,0
+R93354,Brass Pizzeria,Brennmark,Pizza,small,2023-11-06,34,0,,0,12,1
+R93499,Station Wasabi,Ravenmot,Sushi and rolls,small,2024-03-22,26,0,2026-05-16,0,9,1
+R93605,Little Burger Bar,Marrowin,Burgers,small,2026-02-13,7,0,,0,7,0
+R93666,Mama Bowls,Avelon,Healthy bowls,small,2025-12-03,9,0,,0,9,0
+R94061,Uncle Manti,Tarnwick,Dumplings,small,2020-08-09,73,0,2026-08-25,0,12,0
+R94187,Cedar Mangal,Marrowin,Grill and kebab,small,2024-03-09,30,0,,0,12,0
+R94469,Old Mill Grill,Tarnwick,Grill and kebab,small,2022-06-18,51,0,,0,12,0
+R94504,Happy Ramen House,Falloby,Noodles and wok,small,2025-11-18,9,0,,0,10,0
+R94572,Lucky Tortilla,Kalvera,Tacos and burritos,small,2024-05-12,28,0,2026-08-30,1,12,0
+R94639,Red Brick Crust,Brennmark,Pizza,small,2023-03-03,42,0,,0,12,0
+R95023,Noble Cantina,Corvane,Tacos and burritos,small,2026-01-17,7,0,,0,8,0
+R95137,Old Mill Maki Bar,Dunmera,Sushi and rolls,small,2023-08-20,36,0,,0,12,0
+R95252,Mama Wings,Oskarn,Chicken and wings,medium,2022-12-30,44,0,,1,12,0
+R95483,Brass Roastery,Quenza,Breakfast and coffee,medium,2024-12-22,20,0,,0,12,0
+R95487,Corner Rice House,Grenholt,Sushi and rolls,small,2024-05-13,28,0,,0,12,0
+R95583,Harbour Sushi,Halvik,,large,2026-01-02,8,0,,1,8,0
+R96244,Humble Salad Bar,Lindessa,Healthy bowls,small,2023-04-20,40,0,,0,12,1
+R96245,Black Pepper Fried Chicken,Medrith,Chicken and wings,small,2025-09-23,11,0,,0,12,0
+R96520,Copper Salad Bar,Jorvale,Healthy bowls,medium,2026-03-30,5,0,,0,6,0
+R96530,Happy Rice House,Jorvale,Sushi and rolls,small,2024-02-18,28,0,2026-06-24,0,10,0
+R96583,Sunny Crust,Wesmira,Pizza,small,2025-02-12,19,0,,0,12,0
+R96657,Mama Hen House,Falloby,Chicken and wings,small,2024-11-25,21,0,,0,12,1
+R97133,Honest Mangal,Corvane,Grill and kebab,small,2024-03-15,30,0,,0,12,0
+R97156,Lantern Bucket,Falloby,Chicken and wings,small,2026-04-28,4,0,,0,5,0
+R97229,Garden Pelmeni Bar,Kalvera,Dumplings,small,2024-05-01,21,0,2026-01-24,0,5,1
+R97611,Wandering Bucket,Jorvale,Chicken and wings,small,2024-09-10,20,0,2026-05-01,0,8,0
+R97959,Rooftop Burger Bar,Pellmoor,Burgers,small,2025-10-05,11,0,,0,11,1
+R98052,Golden Crust,Marrowin,Pizza,small,2019-09-03,83,0,2026-07-18,0,11,0
+R98083,Market Sweet Shop,Halvik,Bakery and desserts,small,2025-01-12,9,0,2025-10-14,0,2,0
+R98218,Tiny Cafe,Kalvera,Breakfast and coffee,small,2023-06-19,38,0,,0,12,0
+R98281,Hilltop Burger Bar,Avelon,Burgers,medium,2021-10-09,59,0,,0,12,0
+R98328,Happy Cantina,Halvik,Tacos and burritos,small,2025-11-16,10,0,,0,10,0
+R98591,Ostro Pizza Works,Kalvera,Pizza,medium,2026-03-16,6,1,,0,0,0
+R98645,Lucky Fresh Kitchen,Avelon,Healthy bowls,small,2024-09-10,24,0,,0,12,0
+R98664,Station Noodle Bar,Pellmoor,Noodles and wok,small,2023-11-25,33,0,,0,12,0
+R98729,Honest Chopsticks,Ravenmot,Noodles and wok,medium,2024-04-16,29,0,,0,12,1
+R98863,Market Bakery,Falloby,Bakery and desserts,small,2024-11-02,22,0,,0,12,0
+R98897,Salt and Coffee,Marrowin,Breakfast and coffee,small,2024-08-13,25,0,,0,12,0
+R98948,Urban Fresh Kitchen,Kalvera,Healthy bowls,medium,2023-05-15,40,0,,1,12,0
+R99401,Market Burger Bar,Falloby,Burgers,small,2025-11-01,10,0,,0,10,0
+R99495,Hilltop Breakfast Club,Marrowin,Breakfast and coffee,small,2026-06-25,2,0,,0,3,0
+R99516,Painted Coop,Brakewen,Chicken and wings,small,2025-03-18,12,0,2026-03-29,0,7,0

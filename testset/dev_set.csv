@@ -1,0 +1,476 @@
+ticket_id,restaurant_id,ticket_date,city_manager_cause,cause_key
+T266575,R34598,2025-09-01,Prices raised relative to the category,price
+T419753,R16932,2025-09-01,Prices raised relative to the category,price
+T545095,R37359,2025-09-01,Promotion ended,promo
+T895211,R91777,2025-09-01,Rating fell below 4.5,rating
+T490013,R81084,2025-09-03,Prices raised relative to the category,price
+T797166,R59569,2025-09-03,New competitor nearby,competitor
+T976704,R33187,2025-09-03,Rating fell below 4.5,rating
+T134606,R21742,2025-09-04,Season or weather,season
+T570660,R34790,2025-09-04,Prices raised relative to the category,price
+T719178,R83888,2025-09-04,Prices raised relative to the category,price
+T921759,R22739,2025-09-04,Rating fell below 4.5,rating
+T125998,R64412,2025-09-05,Prices raised relative to the category,price
+T357787,R27129,2025-09-05,Rating fell below 4.5,rating
+T506409,R78486,2025-09-05,Prices raised relative to the category,price
+T954515,R62836,2025-09-05,New competitor nearby,competitor
+T286859,R42330,2025-09-06,Rating fell below 4.5,rating
+T400481,R31538,2025-09-06,Promotion ended,promo
+T663772,R48169,2025-09-06,Prices raised relative to the category,price
+T812298,R54725,2025-09-07,Promotion ended,promo
+T662811,R52995,2025-09-09,No explanation found,none
+T180705,R67768,2025-09-10,Delivery time grew,delivery
+T590898,R97229,2025-09-10,Delivery time grew,delivery
+T791353,R19707,2025-09-10,Promotion ended,promo
+T128239,R52188,2025-09-11,Delivery time grew,delivery
+T669742,R81576,2025-09-11,Rating fell below 4.5,rating
+T775203,R32720,2025-09-12,Rating fell below 4.5,rating
+T912086,R27328,2025-09-13,Delivery time grew,delivery
+T917556,R51387,2025-09-13,Promotion ended,promo
+T374715,R89118,2025-09-14,New competitor nearby,competitor
+T404208,R64365,2025-09-14,Prices raised relative to the category,price
+T622470,R27779,2025-09-15,New competitor nearby,competitor
+T760193,R28489,2025-09-15,Rating fell below 4.5,rating
+T992991,R98729,2025-09-16,New competitor nearby,competitor
+T192447,R33290,2025-09-17,Rating fell below 4.5,rating
+T559409,R70779,2025-09-17,Prices raised relative to the category,price
+T373893,R20007,2025-09-18,Delivery time grew,delivery
+T459444,R93499,2025-09-18,Prices raised relative to the category,price
+T522821,R78246,2025-09-20,Promotion ended,promo
+T696654,R12792,2025-09-20,Season or weather,season
+T334132,R50919,2025-09-21,Rating fell below 4.5,rating
+T496928,R22870,2025-09-21,Rating fell below 4.5,rating
+T229336,R26561,2025-09-22,Rating fell below 4.5,rating
+T401852,R84496,2025-09-22,Rating fell below 4.5,rating
+T563793,R90455,2025-09-22,Rating fell below 4.5,rating
+T780379,R48792,2025-09-22,Rating fell below 4.5,rating
+T213240,R54923,2025-09-23,Promotion ended,promo
+T455959,R21041,2025-09-23,Rating fell below 4.5,rating
+T914195,R84080,2025-09-23,Rating fell below 4.5,rating
+T403184,R60022,2025-09-24,No explanation found,none
+T296482,R24566,2025-09-26,Prices raised relative to the category,price
+T748975,R80103,2025-09-28,Rating fell below 4.5,rating
+T421713,R71874,2025-09-29,Rating fell below 4.5,rating
+T976972,R72027,2025-09-29,Rating fell below 4.5,rating
+T407107,R19142,2025-09-30,Promotion ended,promo
+T460973,R59228,2025-09-30,No explanation found,none
+T961378,R65785,2025-09-30,Rating fell below 4.5,rating
+T543739,R34725,2025-10-01,Prices raised relative to the category,price
+T437369,R67249,2025-10-02,Rating fell below 4.5,rating
+T873535,R18448,2025-10-02,Rating fell below 4.5,rating
+T116971,R15649,2025-10-03,Prices raised relative to the category,price
+T205121,R69427,2025-10-06,New competitor nearby,competitor
+T399613,R74494,2025-10-06,Rating fell below 4.5,rating
+T668820,R42600,2025-10-06,Prices raised relative to the category,price
+T337245,R42170,2025-10-07,Promotion ended,promo
+T256026,R85952,2025-10-08,Rating fell below 4.5,rating
+T753359,R83666,2025-10-09,Rating fell below 4.5,rating
+T865657,R36710,2025-10-09,Rating fell below 4.5,rating
+T687533,R29198,2025-10-10,Prices raised relative to the category,price
+T309062,R51068,2025-10-11,Prices raised relative to the category,price
+T350211,R73127,2025-10-12,No explanation found,none
+T682480,R17336,2025-10-12,Rating fell below 4.5,rating
+T155871,R88547,2025-10-13,Rating fell below 4.5,rating
+T163048,R35190,2025-10-15,No explanation found,none
+T854147,R49722,2025-10-15,Prices raised relative to the category,price
+T335973,R54531,2025-10-16,Rating fell below 4.5,rating
+T445332,R16268,2025-10-16,Delivery time grew,delivery
+T809403,R98948,2025-10-16,Delivery time grew,delivery
+T577949,R60621,2025-10-17,New competitor nearby,competitor
+T706451,R51795,2025-10-17,Delivery time grew,delivery
+T498498,R54725,2025-10-18,Rating fell below 4.5,rating
+T860008,R14804,2025-10-18,Rating fell below 4.5,rating
+T702860,R46306,2025-10-19,Rating fell below 4.5,rating
+T797154,R34022,2025-10-19,No explanation found,none
+T513567,R85852,2025-10-20,Delivery time grew,delivery
+T524295,R83570,2025-10-20,Delivery time grew,delivery
+T540316,R64110,2025-10-21,Season or weather,season
+T652894,R63659,2025-10-21,Prices raised relative to the category,price
+T755257,R36992,2025-10-21,No explanation found,none
+T210460,R64828,2025-10-22,Delivery time grew,delivery
+T393227,R27261,2025-10-22,Rating fell below 4.5,rating
+T763336,R54740,2025-10-25,Delivery time grew,delivery
+T402037,R22870,2025-10-26,Rating fell below 4.5,rating
+T863611,R21669,2025-10-26,Rating fell below 4.5,rating
+T351538,R38920,2025-10-27,New competitor nearby,competitor
+T876651,R43721,2025-10-27,Rating fell below 4.5,rating
+T167150,R46006,2025-10-28,Delivery time grew,delivery
+T368883,R49886,2025-10-28,Delivery time grew,delivery
+T741630,R76437,2025-10-30,Delivery time grew,delivery
+T516963,R24566,2025-10-31,Prices raised relative to the category,price
+T473393,R72496,2025-11-01,Rating fell below 4.5,rating
+T647180,R44499,2025-11-01,Delivery time grew,delivery
+T844841,R31500,2025-11-01,No explanation found,none
+T551926,R68881,2025-11-02,Delivery time grew,delivery
+T630027,R75268,2025-11-02,Delivery time grew,delivery
+T213257,R55824,2025-11-03,Season or weather,season
+T268206,R43439,2025-11-05,Rating fell below 4.5,rating
+T579667,R91610,2025-11-05,Rating fell below 4.5,rating
+T330053,R43378,2025-11-07,Delivery time grew,delivery
+T610136,R99516,2025-11-07,Rating fell below 4.5,rating
+T315135,R31538,2025-11-08,New competitor nearby,competitor
+T585783,R50228,2025-11-08,New competitor nearby,competitor
+T657981,R28840,2025-11-10,Prices raised relative to the category,price
+T596288,R34465,2025-11-11,Rating fell below 4.5,rating
+T930112,R95137,2025-11-11,Prices raised relative to the category,price
+T362747,R31131,2025-11-12,Promotion ended,promo
+T392663,R92166,2025-11-12,Promotion ended,promo
+T190492,R81576,2025-11-13,Rating fell below 4.5,rating
+T505001,R94187,2025-11-15,Delivery time grew,delivery
+T964579,R21846,2025-11-15,Rating fell below 4.5,rating
+T142559,R59935,2025-11-16,Delivery time grew,delivery
+T944751,R97611,2025-11-16,Delivery time grew,delivery
+T953729,R52995,2025-11-16,Promotion ended,promo
+T160365,R65561,2025-11-17,Promotion ended,promo
+T621847,R69427,2025-11-17,Rating fell below 4.5,rating
+T208133,R71658,2025-11-18,Delivery time grew,delivery
+T658694,R83523,2025-11-18,Delivery time grew,delivery
+T931816,R18000,2025-11-18,New competitor nearby,competitor
+T603514,R90836,2025-11-19,Prices raised relative to the category,price
+T206341,R54965,2025-11-20,New competitor nearby,competitor
+T207974,R18093,2025-11-20,Promotion ended,promo
+T482303,R69293,2025-11-22,No explanation found,none
+T800454,R70417,2025-11-22,Delivery time grew,delivery
+T755290,R37408,2025-11-24,Rating fell below 4.5,rating
+T854012,R32224,2025-11-24,Rating fell below 4.5,rating
+T520761,R92258,2025-11-25,Rating fell below 4.5,rating
+T371982,R67249,2025-11-26,Rating fell below 4.5,rating
+T450394,R89868,2025-11-26,Delivery time grew,delivery
+T633578,R52536,2025-11-26,Rating fell below 4.5,rating
+T277445,R81286,2025-11-28,New competitor nearby,competitor
+T373863,R87915,2025-11-28,Prices raised relative to the category,price
+T506680,R42005,2025-11-28,Promotion ended,promo
+T864638,R83666,2025-11-28,Rating fell below 4.5,rating
+T404355,R34425,2025-11-30,Delivery time grew,delivery
+T762775,R76824,2025-11-30,Rating fell below 4.5,rating
+T314585,R74768,2025-12-01,New competitor nearby,competitor
+T634327,R78504,2025-12-01,Promotion ended,promo
+T760463,R89118,2025-12-01,Promotion ended,promo
+T141892,R47619,2025-12-02,New competitor nearby,competitor
+T722192,R94639,2025-12-03,Rating fell below 4.5,rating
+T767235,R13638,2025-12-03,Promotion ended,promo
+T143015,R48169,2025-12-05,Prices raised relative to the category,price
+T404752,R93499,2025-12-05,Prices raised relative to the category,price
+T644974,R10909,2025-12-05,New competitor nearby,competitor
+T847906,R89572,2025-12-06,New competitor nearby,competitor
+T848423,R54725,2025-12-06,Rating fell below 4.5,rating
+T958895,R23148,2025-12-06,Rating fell below 4.5,rating
+T117739,R58776,2025-12-07,Rating fell below 4.5,rating
+T351914,R50919,2025-12-07,Prices raised relative to the category,price
+T737471,R38354,2025-12-08,Season or weather,season
+T840989,R74999,2025-12-10,Promotion ended,promo
+T975484,R79019,2025-12-10,Prices raised relative to the category,price
+T990077,R49722,2025-12-10,Rating fell below 4.5,rating
+T902750,R69315,2025-12-12,Promotion ended,promo
+T913967,R91546,2025-12-12,Promotion ended,promo
+T392503,R14804,2025-12-13,Delivery time grew,delivery
+T514612,R34598,2025-12-13,Rating fell below 4.5,rating
+T124909,R15681,2025-12-14,Rating fell below 4.5,rating
+T211713,R45773,2025-12-14,Rating fell below 4.5,rating
+T433624,R21746,2025-12-14,Rating fell below 4.5,rating
+T259547,R35751,2025-12-15,New competitor nearby,competitor
+T414878,R97229,2025-12-15,Rating fell below 4.5,rating
+T141737,R59569,2025-12-16,No explanation found,none
+T955047,R49886,2025-12-17,Delivery time grew,delivery
+T124693,R59008,2025-12-18,Promotion ended,promo
+T156896,R92087,2025-12-18,Promotion ended,promo
+T396448,R68430,2025-12-18,Rating fell below 4.5,rating
+T562746,R44253,2025-12-18,Promotion ended,promo
+T686358,R83529,2025-12-18,Prices raised relative to the category,price
+T916968,R87884,2025-12-18,Delivery time grew,delivery
+T433270,R65919,2025-12-19,Promotion ended,promo
+T460147,R45442,2025-12-19,Promotion ended,promo
+T522587,R43378,2025-12-19,Rating fell below 4.5,rating
+T927778,R51387,2025-12-19,Rating fell below 4.5,rating
+T548505,R50228,2025-12-20,New competitor nearby,competitor
+T580679,R17698,2025-12-20,New competitor nearby,competitor
+T790456,R81576,2025-12-20,New competitor nearby,competitor
+T897273,R96530,2025-12-20,Prices raised relative to the category,price
+T926530,R61031,2025-12-20,Rating fell below 4.5,rating
+T959038,R38603,2025-12-20,Rating fell below 4.5,rating
+T284600,R10166,2025-12-21,Prices raised relative to the category,price
+T686719,R43478,2025-12-21,Prices raised relative to the category,price
+T161136,R17618,2025-12-23,Promotion ended,promo
+T386096,R59084,2025-12-23,Promotion ended,promo
+T587862,R68058,2025-12-23,Prices raised relative to the category,price
+T475010,R16769,2025-12-24,Promotion ended,promo
+T597858,R75902,2025-12-24,Delivery time grew,delivery
+T926866,R43439,2025-12-24,Rating fell below 4.5,rating
+T139229,R99516,2025-12-25,Rating fell below 4.5,rating
+T200981,R58139,2025-12-25,Prices raised relative to the category,price
+T467631,R64110,2025-12-25,Season or weather,season
+T183399,R29757,2025-12-26,Delivery time grew,delivery
+T338761,R94572,2025-12-26,Rating fell below 4.5,rating
+T427276,R47162,2025-12-27,Prices raised relative to the category,price
+T146027,R53547,2025-12-28,New competitor nearby,competitor
+T288968,R44940,2025-12-29,Season or weather,season
+T452419,R70417,2025-12-29,Delivery time grew,delivery
+T786505,R96583,2025-12-29,Rating fell below 4.5,rating
+T343914,R21239,2025-12-30,New competitor nearby,competitor
+T527797,R47232,2025-12-30,Delivery time grew,delivery
+T511848,R49925,2025-12-31,Promotion ended,promo
+T461523,R21967,2026-01-01,Rating fell below 4.5,rating
+T105375,R29198,2026-01-02,Prices raised relative to the category,price
+T157096,R55969,2026-01-02,Prices raised relative to the category,price
+T711862,R18363,2026-01-02,Promotion ended,promo
+T751122,R87915,2026-01-02,Prices raised relative to the category,price
+T921490,R59491,2026-01-02,New competitor nearby,competitor
+T874939,R98948,2026-01-03,Rating fell below 4.5,rating
+T986247,R72496,2026-01-03,New competitor nearby,competitor
+T128765,R54752,2026-01-05,New competitor nearby,competitor
+T651857,R88547,2026-01-05,New competitor nearby,competitor
+T827188,R48945,2026-01-05,Season or weather,season
+T329888,R58160,2026-01-06,Promotion ended,promo
+T770567,R90455,2026-01-06,Prices raised relative to the category,price
+T255759,R69131,2026-01-07,Rating fell below 4.5,rating
+T297283,R83825,2026-01-07,Prices raised relative to the category,price
+T428744,R61807,2026-01-07,Promotion ended,promo
+T442860,R29774,2026-01-07,Delivery time grew,delivery
+T466774,R12219,2026-01-07,New competitor nearby,competitor
+T539857,R28372,2026-01-07,Season or weather,season
+T871299,R47619,2026-01-07,New competitor nearby,competitor
+T162668,R56780,2026-01-08,Prices raised relative to the category,price
+T399716,R49288,2026-01-08,New competitor nearby,competitor
+T886459,R70262,2026-01-08,Promotion ended,promo
+T180471,R90836,2026-01-09,Promotion ended,promo
+T710971,R11588,2026-01-09,New competitor nearby,competitor
+T170014,R54725,2026-01-10,Rating fell below 4.5,rating
+T174614,R89118,2026-01-10,Prices raised relative to the category,price
+T862531,R26247,2026-01-10,Rating fell below 4.5,rating
+T975627,R21041,2026-01-11,New competitor nearby,competitor
+T209966,R29829,2026-01-12,Season or weather,season
+T832298,R84496,2026-01-12,Season or weather,season
+T561516,R68106,2026-01-14,No explanation found,none
+T881952,R65561,2026-01-14,Delivery time grew,delivery
+T736919,R15062,2026-01-15,Delivery time grew,delivery
+T803954,R83888,2026-01-15,Prices raised relative to the category,price
+T298798,R74679,2026-01-16,Prices raised relative to the category,price
+T479207,R32720,2026-01-16,Rating fell below 4.5,rating
+T555307,R81286,2026-01-16,Delivery time grew,delivery
+T216482,R86734,2026-01-17,New competitor nearby,competitor
+T516565,R11577,2026-01-18,New competitor nearby,competitor
+T627991,R21746,2026-01-18,Rating fell below 4.5,rating
+T925330,R50927,2026-01-18,Delivery time grew,delivery
+T258477,R17825,2026-01-19,Rating fell below 4.5,rating
+T219340,R33140,2026-01-20,Delivery time grew,delivery
+T322155,R19328,2026-01-20,New competitor nearby,competitor
+T583582,R11634,2026-01-20,Rating fell below 4.5,rating
+T594883,R45152,2026-01-20,Delivery time grew,delivery
+T623751,R69197,2026-01-20,Rating fell below 4.5,rating
+T968334,R89985,2026-01-20,Rating fell below 4.5,rating
+T691428,R44544,2026-01-21,Rating fell below 4.5,rating
+T946617,R56990,2026-01-21,Promotion ended,promo
+T151352,R89572,2026-01-22,Rating fell below 4.5,rating
+T327348,R50919,2026-01-23,Delivery time grew,delivery
+T391327,R78246,2026-01-23,Delivery time grew,delivery
+T441131,R18918,2026-01-23,Prices raised relative to the category,price
+T792713,R15649,2026-01-23,Prices raised relative to the category,price
+T100593,R98729,2026-01-26,Rating fell below 4.5,rating
+T523094,R59228,2026-01-26,Prices raised relative to the category,price
+T515470,R34022,2026-01-27,Delivery time grew,delivery
+T313233,R35190,2026-01-28,Delivery time grew,delivery
+T550124,R62612,2026-01-28,Delivery time grew,delivery
+T136200,R28675,2026-01-30,Delivery time grew,delivery
+T842686,R23248,2026-01-30,Prices raised relative to the category,price
+T880492,R16118,2026-01-30,Rating fell below 4.5,rating
+T347784,R43478,2026-01-31,Prices raised relative to the category,price
+T225041,R42600,2026-02-01,Prices raised relative to the category,price
+T288628,R34037,2026-02-01,Prices raised relative to the category,price
+T760113,R45063,2026-02-01,Rating fell below 4.5,rating
+T296209,R87864,2026-02-03,New competitor nearby,competitor
+T511608,R14731,2026-02-03,Prices raised relative to the category,price
+T726911,R66333,2026-02-03,Delivery time grew,delivery
+T142937,R13584,2026-02-04,Delivery time grew,delivery
+T282328,R33290,2026-02-05,Rating fell below 4.5,rating
+T365551,R48305,2026-02-07,Prices raised relative to the category,price
+T320614,R67516,2026-02-08,Delivery time grew,delivery
+T537393,R24782,2026-02-08,Rating fell below 4.5,rating
+T990802,R18233,2026-02-09,New competitor nearby,competitor
+T267767,R34725,2026-02-10,Rating fell below 4.5,rating
+T847324,R55462,2026-02-10,New competitor nearby,competitor
+T173075,R32196,2026-02-11,No explanation found,none
+T561293,R13638,2026-02-11,Rating fell below 4.5,rating
+T192105,R22266,2026-02-15,No explanation found,none
+T900512,R15256,2026-02-15,Promotion ended,promo
+T446397,R70417,2026-02-16,Rating fell below 4.5,rating
+T647291,R96245,2026-02-16,Promotion ended,promo
+T198536,R66221,2026-02-17,New competitor nearby,competitor
+T430352,R43721,2026-02-17,Rating fell below 4.5,rating
+T462809,R21106,2026-02-18,Promotion ended,promo
+T737913,R22739,2026-02-18,Rating fell below 4.5,rating
+T457641,R56348,2026-02-19,Delivery time grew,delivery
+T753956,R58139,2026-02-19,Rating fell below 4.5,rating
+T922641,R21846,2026-02-19,Prices raised relative to the category,price
+T288613,R47162,2026-02-20,Prices raised relative to the category,price
+T339516,R85952,2026-02-20,Promotion ended,promo
+T514372,R29757,2026-02-20,Rating fell below 4.5,rating
+T935429,R55683,2026-02-21,Promotion ended,promo
+T240320,R34598,2026-02-22,Rating fell below 4.5,rating
+T502741,R58776,2026-02-22,New competitor nearby,competitor
+T556494,R17698,2026-02-22,New competitor nearby,competitor
+T621621,R70078,2026-02-22,Delivery time grew,delivery
+T786958,R55969,2026-02-22,New competitor nearby,competitor
+T282112,R23532,2026-02-23,Prices raised relative to the category,price
+T513069,R54752,2026-02-23,Delivery time grew,delivery
+T810325,R69427,2026-02-23,New competitor nearby,competitor
+T484604,R83570,2026-02-24,Promotion ended,promo
+T716499,R87883,2026-02-24,Delivery time grew,delivery
+T820977,R34584,2026-02-24,Prices raised relative to the category,price
+T558844,R74679,2026-02-25,Prices raised relative to the category,price
+T305263,R70052,2026-02-26,Rating fell below 4.5,rating
+T440520,R70220,2026-02-26,Rating fell below 4.5,rating
+T544502,R21742,2026-02-26,Promotion ended,promo
+T549576,R92430,2026-02-26,Rating fell below 4.5,rating
+T124979,R82236,2026-02-27,Rating fell below 4.5,rating
+T166085,R81286,2026-02-27,Delivery time grew,delivery
+T460598,R11421,2026-02-27,Prices raised relative to the category,price
+T723012,R95487,2026-02-27,Promotion ended,promo
+T757705,R78246,2026-02-27,Delivery time grew,delivery
+T769639,R81494,2026-02-27,Delivery time grew,delivery
+T518645,R69315,2026-02-28,Rating fell below 4.5,rating
+T629879,R38350,2026-02-28,Prices raised relative to the category,price
+T123092,R59357,2026-03-01,Prices raised relative to the category,price
+T699726,R45773,2026-03-01,Prices raised relative to the category,price
+T146016,R75201,2026-03-02,Delivery time grew,delivery
+T231751,R94187,2026-03-02,Delivery time grew,delivery
+T682078,R74494,2026-03-02,Promotion ended,promo
+T268988,R20974,2026-03-03,New competitor nearby,competitor
+T187459,R18448,2026-03-04,Promotion ended,promo
+T533746,R78504,2026-03-04,Rating fell below 4.5,rating
+T647230,R18052,2026-03-04,Delivery time grew,delivery
+T281233,R16268,2026-03-05,Prices raised relative to the category,price
+T617679,R93666,2026-03-05,Rating fell below 4.5,rating
+T673640,R77629,2026-03-05,Season or weather,season
+T716944,R51795,2026-03-05,No explanation found,none
+T347340,R68026,2026-03-06,New competitor nearby,competitor
+T975541,R16118,2026-03-06,Rating fell below 4.5,rating
+T793004,R11245,2026-03-07,Promotion ended,promo
+T863182,R29828,2026-03-08,New competitor nearby,competitor
+T221563,R39845,2026-03-09,Prices raised relative to the category,price
+T290187,R73127,2026-03-09,Season or weather,season
+T388779,R89118,2026-03-09,Rating fell below 4.5,rating
+T695163,R78223,2026-03-09,Rating fell below 4.5,rating
+T204834,R21464,2026-03-10,Rating fell below 4.5,rating
+T206195,R37362,2026-03-10,Rating fell below 4.5,rating
+T172998,R18000,2026-03-11,Promotion ended,promo
+T213881,R68430,2026-03-11,Rating fell below 4.5,rating
+T658612,R81084,2026-03-11,Promotion ended,promo
+T942343,R46006,2026-03-11,Rating fell below 4.5,rating
+T423033,R72027,2026-03-14,Delivery time grew,delivery
+T826682,R35751,2026-03-15,Delivery time grew,delivery
+T884464,R85215,2026-03-15,Promotion ended,promo
+T520916,R18064,2026-03-16,New competitor nearby,competitor
+T346827,R32190,2026-03-17,Promotion ended,promo
+T718844,R90455,2026-03-17,No explanation found,none
+T837503,R98281,2026-03-17,Promotion ended,promo
+T955649,R42600,2026-03-17,Prices raised relative to the category,price
+T143727,R68058,2026-03-18,New competitor nearby,competitor
+T611278,R42475,2026-03-18,Season or weather,season
+T908436,R17618,2026-03-18,New competitor nearby,competitor
+T926964,R19707,2026-03-18,Prices raised relative to the category,price
+T972309,R85583,2026-03-18,New competitor nearby,competitor
+T600007,R94504,2026-03-19,Promotion ended,promo
+T749716,R98052,2026-03-19,Rating fell below 4.5,rating
+T661220,R54740,2026-03-20,Rating fell below 4.5,rating
+T761517,R36586,2026-03-20,Delivery time grew,delivery
+T774874,R64381,2026-03-20,Prices raised relative to the category,price
+T462172,R29486,2026-03-21,Rating fell below 4.5,rating
+T651500,R95483,2026-03-21,Promotion ended,promo
+T694640,R50243,2026-03-21,Promotion ended,promo
+T968899,R86666,2026-03-21,Prices raised relative to the category,price
+T414672,R15256,2026-03-22,New competitor nearby,competitor
+T681207,R42005,2026-03-22,Promotion ended,promo
+T945668,R75268,2026-03-22,Delivery time grew,delivery
+T387855,R38354,2026-03-24,Rating fell below 4.5,rating
+T709572,R45152,2026-03-24,Rating fell below 4.5,rating
+T800234,R44948,2026-03-24,Delivery time grew,delivery
+T958805,R56780,2026-03-24,New competitor nearby,competitor
+T238589,R49886,2026-03-25,Prices raised relative to the category,price
+T324480,R41243,2026-03-25,Season or weather,season
+T692977,R11634,2026-03-25,Rating fell below 4.5,rating
+T930773,R40435,2026-03-25,Delivery time grew,delivery
+T216725,R83825,2026-03-26,Delivery time grew,delivery
+T270576,R44499,2026-03-26,Delivery time grew,delivery
+T721019,R47371,2026-03-27,Delivery time grew,delivery
+T784270,R50927,2026-03-27,Rating fell below 4.5,rating
+T674808,R68891,2026-03-28,Promotion ended,promo
+T116750,R87864,2026-03-29,New competitor nearby,competitor
+T474420,R30636,2026-03-29,Season or weather,season
+T563402,R82443,2026-03-29,Delivery time grew,delivery
+T916472,R34465,2026-03-29,Rating fell below 4.5,rating
+T919056,R24782,2026-03-29,Delivery time grew,delivery
+T408856,R79019,2026-03-30,Delivery time grew,delivery
+T862124,R81054,2026-03-30,New competitor nearby,competitor
+T893953,R33503,2026-03-30,Rating fell below 4.5,rating
+T394236,R78013,2026-03-31,Rating fell below 4.5,rating
+T428671,R99401,2026-03-31,Delivery time grew,delivery
+T430677,R17118,2026-03-31,Prices raised relative to the category,price
+T476941,R13626,2026-03-31,Promotion ended,promo
+T770084,R44940,2026-03-31,Season or weather,season
+T538411,R89985,2026-04-01,Rating fell below 4.5,rating
+T684526,R98328,2026-04-01,Prices raised relative to the category,price
+T107499,R38432,2026-04-02,Promotion ended,promo
+T534800,R92430,2026-04-03,Rating fell below 4.5,rating
+T924509,R89572,2026-04-03,Rating fell below 4.5,rating
+T970361,R31131,2026-04-03,Prices raised relative to the category,price
+T415726,R93261,2026-04-04,Rating fell below 4.5,rating
+T488129,R97611,2026-04-04,Rating fell below 4.5,rating
+T796748,R88667,2026-04-04,Rating fell below 4.5,rating
+T594190,R79968,2026-04-05,No explanation found,none
+T777195,R94469,2026-04-05,New competitor nearby,competitor
+T831862,R28489,2026-04-07,Delivery time grew,delivery
+T150928,R79859,2026-04-08,Delivery time grew,delivery
+T230916,R66328,2026-04-08,Delivery time grew,delivery
+T715982,R52700,2026-04-08,New competitor nearby,competitor
+T385025,R83747,2026-04-09,Promotion ended,promo
+T588507,R13776,2026-04-09,New competitor nearby,competitor
+T926795,R98863,2026-04-09,Delivery time grew,delivery
+T506464,R48305,2026-04-10,Rating fell below 4.5,rating
+T566439,R18052,2026-04-10,Delivery time grew,delivery
+T597218,R70052,2026-04-10,Rating fell below 4.5,rating
+T600776,R16268,2026-04-10,Prices raised relative to the category,price
+T687065,R51795,2026-04-10,Rating fell below 4.5,rating
+T734849,R18918,2026-04-10,Delivery time grew,delivery
+T846741,R52188,2026-04-10,Season or weather,season
+T330784,R54965,2026-04-11,Delivery time grew,delivery
+T367838,R59088,2026-04-11,Rating fell below 4.5,rating
+T998645,R93666,2026-04-11,Rating fell below 4.5,rating
+T234153,R29065,2026-04-12,Rating fell below 4.5,rating
+T869027,R19705,2026-04-12,New competitor nearby,competitor
+T981346,R76824,2026-04-12,Delivery time grew,delivery
+T165951,R42472,2026-04-13,Promotion ended,promo
+T243988,R17698,2026-04-13,New competitor nearby,competitor
+T551561,R14526,2026-04-13,Season or weather,season
+T647830,R96583,2026-04-13,New competitor nearby,competitor
+T679193,R83523,2026-04-13,Rating fell below 4.5,rating
+T273307,R87118,2026-04-14,Season or weather,season
+T600208,R90146,2026-04-14,Promotion ended,promo
+T711536,R19328,2026-04-14,Season or weather,season
+T974519,R20644,2026-04-14,Promotion ended,promo
+T350863,R59569,2026-04-15,Prices raised relative to the category,price
+T961494,R77629,2026-04-15,Rating fell below 4.5,rating
+T642914,R18448,2026-04-16,Promotion ended,promo
+T390924,R87802,2026-04-17,Delivery time grew,delivery
+T188327,R70417,2026-04-19,Rating fell below 4.5,rating
+T516569,R34022,2026-04-19,Rating fell below 4.5,rating
+T865554,R27315,2026-04-19,Prices raised relative to the category,price
+T138850,R53547,2026-04-20,Season or weather,season
+T168281,R21106,2026-04-20,Delivery time grew,delivery
+T652156,R18064,2026-04-20,Season or weather,season
+T819588,R66221,2026-04-20,New competitor nearby,competitor
+T786472,R93354,2026-04-21,Rating fell below 4.5,rating
+T246358,R16932,2026-04-22,No explanation found,none
+T308184,R11245,2026-04-23,Season or weather,season
+T267868,R81475,2026-04-25,Prices raised relative to the category,price
+T160773,R42005,2026-04-26,Prices raised relative to the category,price
+T606752,R74147,2026-04-26,Rating fell below 4.5,rating
+T786761,R55683,2026-04-26,Rating fell below 4.5,rating
+T636350,R84080,2026-04-28,Rating fell below 4.5,rating
+T291282,R85852,2026-04-29,Delivery time grew,delivery
+T241003,R11588,2026-04-30,Delivery time grew,delivery
+T337288,R64110,2026-04-30,Delivery time grew,delivery
+T439775,R34584,2026-04-30,Delivery time grew,delivery
+T603320,R21742,2026-04-30,Prices raised relative to the category,price
+T823999,R63803,2026-04-30,Promotion ended,promo
+T830555,R66572,2026-04-30,Delivery time grew,delivery
+T841098,R14804,2026-04-30,Prices raised relative to the category,price
