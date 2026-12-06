@@ -1,0 +1,184 @@
+{
+ "threshold": 0.8,
+ "confidence_threshold": 0.82,
+ "test": {
+  "set": "test",
+  "file_sha256": "86d7e1ca9254eca6a11144edb551547fc015c4e45b0fe62bfdb2c8e3386ddced",
+  "cases": 265,
+  "period": [
+   "2026-05-02",
+   "2026-08-31"
+  ],
+  "one_reason": 67,
+  "one_reason_share": 0.2528301886792453,
+  "agreed": 60,
+  "agreement": 0.8955223880597015,
+  "several_changes": 190,
+  "nothing_stands_out": 8,
+  "not_enough_history": 0,
+  "manager_cause_listed": 228,
+  "manager_cause_listed_base": 252,
+  "no_pick_with_manager_cause": 186,
+  "no_pick_first_change_is_manager_cause": 115,
+  "no_pick_manager_cause_in_three_shown": 163,
+  "no_pick_listing_one_change": 40,
+  "nothing_and_manager_found_nothing": 2,
+  "per_cause": {
+   "rating": {
+    "in_set": 75,
+    "named": 33,
+    "agreed": 30
+   },
+   "price": {
+    "in_set": 48,
+    "named": 13,
+    "agreed": 11
+   },
+   "delivery": {
+    "in_set": 37,
+    "named": 9,
+    "agreed": 7
+   },
+   "promo": {
+    "in_set": 37,
+    "named": 9,
+    "agreed": 9
+   },
+   "competitor": {
+    "in_set": 22,
+    "named": 1,
+    "agreed": 1
+   },
+   "season": {
+    "in_set": 39,
+    "named": 2,
+    "agreed": 2
+   }
+  },
+  "confusion": {
+   "competitor|competitor": 1,
+   "competitor|nothing_stands_out": 1,
+   "competitor|price": 1,
+   "competitor|rating": 1,
+   "competitor|several_changes": 18,
+   "delivery|delivery": 7,
+   "delivery|several_changes": 30,
+   "none|delivery": 1,
+   "none|nothing_stands_out": 2,
+   "none|several_changes": 4,
+   "price|nothing_stands_out": 2,
+   "price|price": 11,
+   "price|several_changes": 35,
+   "promo|nothing_stands_out": 1,
+   "promo|promo": 9,
+   "promo|several_changes": 27,
+   "rating|price": 1,
+   "rating|rating": 30,
+   "rating|several_changes": 44,
+   "season|delivery": 1,
+   "season|nothing_stands_out": 2,
+   "season|rating": 2,
+   "season|season": 2,
+   "season|several_changes": 32
+  },
+  "order_months_checked": 979,
+  "order_months_matching": 979,
+  "sales_months_matching": 970,
+  "cards_with_unmatched_orders": 0
+ },
+ "dev": {
+  "set": "dev",
+  "file_sha256": "0029d4b8636049a6eafdc5a9ec3a7b573a2a24d2459ac9169d18d4158ebc1629",
+  "cases": 475,
+  "period": [
+   "2025-09-01",
+   "2026-04-30"
+  ],
+  "one_reason": 142,
+  "one_reason_share": 0.29894736842105263,
+  "agreed": 133,
+  "agreement": 0.9366197183098591,
+  "several_changes": 251,
+  "nothing_stands_out": 31,
+  "not_enough_history": 51,
+  "manager_cause_listed": 341,
+  "manager_cause_listed_base": 387,
+  "no_pick_with_manager_cause": 245,
+  "no_pick_first_change_is_manager_cause": 173,
+  "no_pick_manager_cause_in_three_shown": 206,
+  "no_pick_listing_one_change": 83,
+  "nothing_and_manager_found_nothing": 9,
+  "per_cause": {
+   "rating": {
+    "in_set": 141,
+    "named": 66,
+    "agreed": 62
+   },
+   "price": {
+    "in_set": 79,
+    "named": 24,
+    "agreed": 22
+   },
+   "delivery": {
+    "in_set": 88,
+    "named": 25,
+    "agreed": 23
+   },
+   "promo": {
+    "in_set": 65,
+    "named": 19,
+    "agreed": 18
+   },
+   "competitor": {
+    "in_set": 61,
+    "named": 7,
+    "agreed": 7
+   },
+   "season": {
+    "in_set": 24,
+    "named": 1,
+    "agreed": 1
+   }
+  },
+  "confusion": {
+   "competitor|competitor": 7,
+   "competitor|not_enough_history": 5,
+   "competitor|nothing_stands_out": 6,
+   "competitor|rating": 3,
+   "competitor|several_changes": 40,
+   "delivery|delivery": 23,
+   "delivery|not_enough_history": 5,
+   "delivery|nothing_stands_out": 3,
+   "delivery|price": 1,
+   "delivery|several_changes": 56,
+   "none|not_enough_history": 2,
+   "none|nothing_stands_out": 9,
+   "none|several_changes": 6,
+   "price|delivery": 1,
+   "price|not_enough_history": 12,
+   "price|nothing_stands_out": 3,
+   "price|price": 22,
+   "price|promo": 1,
+   "price|several_changes": 40,
+   "promo|not_enough_history": 7,
+   "promo|nothing_stands_out": 3,
+   "promo|promo": 18,
+   "promo|rating": 1,
+   "promo|several_changes": 36,
+   "rating|delivery": 1,
+   "rating|not_enough_history": 18,
+   "rating|nothing_stands_out": 5,
+   "rating|rating": 62,
+   "rating|several_changes": 55,
+   "season|not_enough_history": 2,
+   "season|nothing_stands_out": 2,
+   "season|price": 1,
+   "season|season": 1,
+   "season|several_changes": 18
+  },
+  "order_months_checked": 1307,
+  "order_months_matching": 1307,
+  "sales_months_matching": 1293,
+  "cards_with_unmatched_orders": 0
+ }
+}

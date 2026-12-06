@@ -62,6 +62,10 @@ def score_set(pack, name: str) -> dict:
     nothing = [p for p in preds if p["card_status"] == "nothing_stands_out"]
     short = [p for p in preds if p["card_status"] == "not_enough_history"]
     shown = named + several
+    # Descriptive only (nothing is tuned on these): how useful the list is when no reason is named.
+    with_cause = [p for p in several if p["city_manager_cause"] != "none"]
+    first_ok = sum(p["changes_listed"].split("+")[0] == p["city_manager_cause"] for p in with_cause)
+    top3_ok = sum(p["city_manager_cause"] in p["changes_listed"].split("+")[:3] for p in with_cause)
     listed_ok = [p for p in shown if p["manager_cause_listed"] == 1]
     listed_base = [p for p in shown if p["manager_cause_listed"] != ""]
     per_cause = {}
@@ -88,6 +92,10 @@ def score_set(pack, name: str) -> dict:
         "not_enough_history": len(short),
         "manager_cause_listed": len(listed_ok),
         "manager_cause_listed_base": len(listed_base),
+        "no_pick_with_manager_cause": len(with_cause),
+        "no_pick_first_change_is_manager_cause": first_ok,
+        "no_pick_manager_cause_in_three_shown": top3_ok,
+        "no_pick_listing_one_change": sum(len(p["changes_listed"].split("+")) == 1 for p in several),
         "nothing_and_manager_found_nothing": sum(p["city_manager_cause"] == "none" for p in nothing),
         "per_cause": per_cause,
         "confusion": {f"{a}|{b}": v for (a, b), v in sorted(confusion.items())},
@@ -117,11 +125,15 @@ def write_markdown(test: dict, dev: dict, points: dict) -> str:
     L.append(f"| Threshold (pitch, slide 7) | at least {THRESHOLD:.0%} |")
     L.append(f"| **Agreement** | **{pct(t['agreed'], t['one_reason'])}** ({t['agreed']} of {t['one_reason']}), threshold {verdict} |")
     L.append(f"| Cards that name one reason | {t['one_reason']} of {t['cases']} ({pct(t['one_reason'], t['cases'])}) |")
-    L.append(f"| Cards that list several changes, no main reason | {t['several_changes']} ({pct(t['several_changes'], t['cases'])}) |")
+    L.append(f"| Cards that list what changed without naming a main reason | {t['several_changes']} ({pct(t['several_changes'], t['cases'])}) |")
+    L.append(f"| – of them, city manager's cause is among the up to three changes shown | {pct(t['no_pick_manager_cause_in_three_shown'], t['no_pick_with_manager_cause'])} "
+             f"({t['no_pick_manager_cause_in_three_shown']} of {t['no_pick_with_manager_cause']} where the manager found a cause) |")
+    L.append(f"| – of them, city manager's cause is the first change shown | {pct(t['no_pick_first_change_is_manager_cause'], t['no_pick_with_manager_cause'])} "
+             f"({t['no_pick_first_change_is_manager_cause']} of {t['no_pick_with_manager_cause']}) |")
     L.append(f"| Cards that say nothing stands out | {t['nothing_stands_out']} ({pct(t['nothing_stands_out'], t['cases'])}); the city manager also found nothing in {t['nothing_and_manager_found_nothing']} |")
     L.append(f"| No card: under 28 days of history | {t['not_enough_history']} |")
-    L.append(f"| City manager's cause is among the changes on the card | {pct(t['manager_cause_listed'], t['manager_cause_listed_base'])} "
-             f"({t['manager_cause_listed']} of {t['manager_cause_listed_base']} cards that show at least one change) |")
+    L.append(f"| City manager's cause fired as one of the six checks | {pct(t['manager_cause_listed'], t['manager_cause_listed_base'])} "
+             f"({t['manager_cause_listed']} of {t['manager_cause_listed_base']} cards with at least one fired check and a manager's cause) |")
     L.append(f"| Order counts on the card against payout statements | {t['order_months_matching']} of {t['order_months_checked']} "
              f"restaurant-months match; cards blocked: {t['cards_with_unmatched_orders']} |")
     L.append("")
