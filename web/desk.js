@@ -190,17 +190,23 @@ function caseDetail(c) {
   return main;
 }
 
+let casesDrawn = "";
 async function loadCases() {
   const cases = await api("/api/cases");
   const open = cases.filter((c) => c.status === "open").length;
   $("cm-count").hidden = open === 0;
   $("cm-count").textContent = open;
   if (!$("pane-cm").classList.contains("on")) return cases;
+  if (!selectedCase || !cases.some((c) => c.id === selectedCase)) selectedCase = cases.length ? cases[0].id : null;
+  // The queue is polled every 1.5 s. Redraw only when something changed,
+  // or a half-written answer would be wiped under the city manager's hands.
+  const drawn = JSON.stringify([selectedCase, cases.map((c) => [c.id, c.status, c.agrees])]);
+  if (drawn === casesDrawn) return cases;
+  casesDrawn = drawn;
   if (!cases.length) {
     $("pane-cm").replaceChildren(h("div", { class: "empty" }, "No cards have been handed over yet. A card arrives here when an owner taps “This isn’t it” or asks for the city manager."));
     return cases;
   }
-  if (!selectedCase || !cases.some((c) => c.id === selectedCase)) selectedCase = cases[0].id;
   const list = h("div", {}, h("div", { class: "col-title" }, h("span", { class: "label" }, "Handed over by the card"), h("span", { class: "step" }, `${open} open`)),
     cases.map((c) => h("div", { class: "case" + (c.id === selectedCase ? " on" : ""), id: `case-${c.id}`, onclick: () => { selectedCase = c.id; loadCases(); } },
       h("div", { class: "top" }, h("span", { class: "nm" }, c.restaurant_name), h("span", { class: "no" }, `#${c.id}`)),

@@ -76,7 +76,7 @@ function ask(card) {
       box.replaceWith(h("div", { class: "sent fade-in", id: "sent" },
         h("div", { class: "label" }, "With your city manager"),
         h("p", {}, res.message),
-        h("div", { class: "case" }, `Case ${res.case_id} · card ${card.card_id}`)));
+        h("div", { class: "ref" }, `Case ${res.case_id} · card ${card.card_id}`)));
       document.getElementById("sent").scrollIntoView({ behavior: "smooth", block: "end" });
     }
   };
