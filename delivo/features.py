@@ -6,9 +6,9 @@ changed around that day: the six things a city manager checks by hand
 """
 from __future__ import annotations
 
-from datetime import date, timedelta
+from datetime import date
 from math import sqrt
-from statistics import mean, pvariance, variance
+from statistics import mean, variance
 
 LOOKBACK = 112      # days of history read
 ONSET_WINDOW = 70   # the step-down is searched in the last 70 days

@@ -1,0 +1,111 @@
+{
+ "seed": 20261102,
+ "parameters": {
+  "pilot_city": "Jorvale",
+  "control_cities": [
+   "Brennmark",
+   "Quenza",
+   "Halvik"
+  ],
+  "active_partners": {
+   "Jorvale": 819,
+   "Brennmark": 678,
+   "Quenza": 544,
+   "Halvik": 521
+  },
+  "small_share": 0.65,
+  "before": [
+   "2026-10-05",
+   "2026-11-01"
+  ],
+  "pilot": [
+   "2026-11-02",
+   "2026-11-29"
+  ],
+  "tickets_per_small_partner_4_weeks": 0.29603674315172346,
+  "escalated_share": 0.3794037940379404,
+  "manager_minutes": {
+   "mean": 28.6,
+   "sd": 16.2
+  },
+  "cards_per_partner_4_weeks": 0.48700000000000004,
+  "proactive_mix": {
+   "several_changes": 0.706060606060606,
+   "one_reason": 0.19595959595959597,
+   "nothing_stands_out": 0.09797979797979799
+  },
+  "at_ticket_mix": {
+   "one_reason": 0.2528301886792453,
+   "several_changes": 0.7169811320754716,
+   "nothing_stands_out": 0.03018867924528302
+  },
+  "named_causes": {
+   "season": 0.07216494845360824,
+   "rating": 0.4587628865979381,
+   "delivery": 0.18556701030927836,
+   "price": 0.07731958762886598,
+   "competitor": 0.09278350515463918,
+   "promo": 0.1134020618556701
+  },
+  "card_before_ticket": 0.47642679900744417,
+  "agreement_expected": 0.845,
+  "sales_hidden_share": 0.009193054136874323,
+  "city_spread": 0.07,
+  "week_spread": 0.05,
+  "opened": 0.58,
+  "settled_by_proactive": {
+   "one_reason": 0.65,
+   "several_changes": 0.4,
+   "nothing_stands_out": 0.05
+  },
+  "settled_at_chat": {
+   "one_reason": 0.5,
+   "several_changes": 0.3,
+   "nothing_stands_out": 0.0
+  },
+  "settled_at_chat_seen_before": 0.1,
+  "escalated_with_card": {
+   "one_reason": 0.55,
+   "several_changes": 0.33,
+   "nothing_stands_out": 0.85
+  },
+  "taps_makes_sense": {
+   "one_reason": 0.45,
+   "several_changes": 0.3,
+   "nothing_stands_out": 0.0
+  },
+  "taps_not_it": {
+   "one_reason": 0.04,
+   "several_changes": 0.05,
+   "nothing_stands_out": 0.1
+  },
+  "manager_minutes_with_card": {
+   "mean": 17.5,
+   "sd": 9.0
+  },
+  "survey_response": 0.32,
+  "stars": {
+   "one_reason": {
+    "5": 0.46,
+    "4": 0.36,
+    "3": 0.12,
+    "2": 0.04,
+    "1": 0.02
+   },
+   "several_changes": {
+    "5": 0.16,
+    "4": 0.36,
+    "3": 0.28,
+    "2": 0.14,
+    "1": 0.06
+   },
+   "nothing_stands_out": {
+    "5": 0.04,
+    "4": 0.14,
+    "3": 0.3,
+    "2": 0.3,
+    "1": 0.22
+   }
+  }
+ }
+}

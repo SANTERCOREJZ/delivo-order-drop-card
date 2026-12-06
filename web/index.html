@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivo · order-drop card</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="start">
+  <div class="label">Case 11 · Delivo partner analytics · Team 8 · prototype</div>
+  <h1>Order-drop card</h1>
+  <p class="lead">When a small restaurant's orders fall, the owner gets one card on the phone: one number, one reason, one place to look. If the card cannot pick a reason, it says so. If the owner says it is wrong, a city manager takes over.</p>
+
+  <div class="cases3" id="cases"></div>
+
+  <div class="startrow">
+    <a class="link solid" href="/desk">Open the desk</a>
+    <button class="link" id="reset">Clear the log and the queue</button>
+    <span class="note" id="note">Any restaurant and any date from the data pack can be typed on the desk.</span>
+  </div>
+
+  <div class="facts" id="facts"></div>
+</div>
+<script src="/static/common.js"></script>
+<script>
+(async () => {
+  const demo = await api("/api/demo");
+  const cases = document.getElementById("cases");
+  demo.cases.forEach((c) => {
+    cases.append(h("div", { class: "c3" },
+      h("div", { class: "k" }, `0${c.n} · ${c.kind}`),
+      h("h2", {}, c.title),
+      h("div", { class: "io" }, `${(c.typed_as || c.restaurant_id).trim()} · ${c.date} · ticket ${c.ticket_id}`),
+      h("p", {}, c.what_to_expect),
+      h("div", { class: "links" },
+        h("a", { class: "link solid", href: `/desk?case=${c.n}` }, "On the desk"),
+        h("a", { class: "link", href: `/owner?rid=${c.restaurant_id}&date=${c.date}&push=1` }, "Owner's phone"))));
+  });
+  const t = demo.test;
+  const fact = (n, text) => h("div", { class: "fact" }, h("div", { class: "n" }, n), h("p", {}, text));
+  document.getElementById("facts").append(
+    fact(`${(t.agreement * 100).toFixed(1)}%`, `of cards that name one reason name the same one as the city manager: ${t.agreed} of ${t.one_reason}. The bar in the specification is 80%.`),
+    fact(t.cases, `past escalations in the frozen test set, ${t.period[0]} to ${t.period[1]}. Never used to set a rule.`),
+    fact(`${t.order_months_matching} of ${t.order_months_checked}`, "restaurant-months where the order counts on the card equal the payout statement."),
+    fact("0", "keys, accounts or installs needed. Python 3.9 and this folder."));
+  document.getElementById("reset").addEventListener("click", async () => {
+    await api("/api/reset", {});
+    document.getElementById("note").textContent = "Cleared: no hand-offs, empty log.";
+  });
+})();
+</script>
+</body>
+</html>

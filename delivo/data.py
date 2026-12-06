@@ -95,6 +95,7 @@ class Pack:
         self._load_reviews()
         self._load_tickets()
         self._load_escalations()
+        self._menu = None  # read on first use: only the price action needs it
 
     # -- restaurants ------------------------------------------------------
     def _load_restaurants(self):
@@ -248,6 +249,20 @@ class Pack:
                 "cause": cause,
                 "minutes": _num(r["minutes_spent"]),
             }
+
+    # -- menu ---------------------------------------------------------------
+    def menu(self, rid: str) -> list[dict]:
+        """Price history of the restaurant's menu items."""
+        if self._menu is None:
+            self._menu = defaultdict(list)
+            for r in _rows("menu_price_history.csv", self.data_dir):
+                price, start = _num(r["price"]), _day(r["valid_from"])
+                if price is None or start is None:
+                    continue
+                self._menu[norm_id(r["restaurant_id"])].append(
+                    {"item": r["item"].strip(), "price": price, "from": start, "to": _day(r["valid_to"])}
+                )
+        return self._menu.get(rid, [])
 
     # -- helpers ----------------------------------------------------------
     def history(self, rid: str, end: date, days: int) -> list[dict]:

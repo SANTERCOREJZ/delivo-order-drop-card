@@ -1,0 +1,60 @@
+{
+ "rule": {
+  "drop": 0.7,
+  "min_usual_week": 20,
+  "cooldown_days": 14
+ },
+ "period": [
+  "2026-03-02",
+  "2026-08-30"
+ ],
+ "weeks": 26,
+ "small_partners_in_pack": 399,
+ "partner_weeks": 8135,
+ "cards": 990,
+ "cards_per_100_partners_per_4_weeks": 48.7,
+ "restaurants_with_a_card": 277,
+ "mix": {
+  "several_changes": 699,
+  "one_reason": 194,
+  "nothing_stands_out": 97
+ },
+ "named_causes": {
+  "season": 14,
+  "rating": 89,
+  "delivery": 36,
+  "price": 15,
+  "competitor": 18,
+  "promo": 22
+ },
+ "old_rule": {
+  "fired_days": 13449,
+  "baseline_ok_days": 45058,
+  "days_with_history": 102076,
+  "share_of_days_with_history": 0.1318
+ },
+ "tickets_checked": 806,
+ "tickets_reached_first": {
+  "7": 277,
+  "14": 384,
+  "28": 512
+ },
+ "orders_dropped_tickets": {
+  "all": 1661,
+  "small": 1130,
+  "small_share": 0.6803,
+  "escalated_share": 0.3618
+ },
+ "escalations": {
+  "all": 740,
+  "small": 483,
+  "small_share": 0.6527,
+  "mean_minutes": 28.6,
+  "with_minutes": 732
+ },
+ "small_tickets_last_4_weeks": {
+  "tickets": 94,
+  "active_small_partners": 311,
+  "per_100": 30.2
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "pilot": {
+  "city": "Jorvale",
+  "from": "2026-11-02",
+  "to": "2026-11-29",
+  "before_from": "2026-10-05",
+  "before_to": "2026-11-01",
+  "small_partners": 532,
+  "control_cities": [
+   "Brennmark",
+   "Quenza",
+   "Halvik"
+  ],
+  "control_small_partners": 1134,
+  "cards": 373,
+  "cards_web_office": 272,
+  "cards_support_chat": 101,
+  "partners_with_a_card": 278
+ },
+ "cards": {
+  "one_reason": 87,
+  "several_changes": 256,
+  "nothing_stands_out": 30,
+  "sales_hidden": 14,
+  "payout_disputes": 0
+ },
+ "agreement": {
+  "rechecked": 87,
+  "agreed": 75,
+  "share": 0.8620689655172413,
+  "low": 0.7742118537134604,
+  "high": 0.9193030117226393,
+  "test_share": 0.8955223880597015,
+  "test_agreed": 60,
+  "test_named": 67,
+  "disagreements": {
+   "season->competitor": 3,
+   "delivery->none": 2,
+   "rating->delivery": 2,
+   "promo->price": 1,
+   "price->none": 1,
+   "delivery->season": 1,
+   "rating->season": 1,
+   "competitor->rating": 1
+  }
+ },
+ "tickets": {
+  "pilot_before": 142,
+  "pilot_during": 87,
+  "control_before": 331,
+  "control_during": 342,
+  "per_100": {
+   "pilot_before": 26.7,
+   "pilot_during": 16.4,
+   "control_before": 29.2,
+   "control_during": 30.2
+  },
+  "change": -0.40702989869038797,
+  "low": -0.5636387386739088,
+  "high": -0.19421458270932068
+ },
+ "city_manager": {
+  "cases_pilot_before": 47,
+  "cases_pilot_during": 40,
+  "cases_control_before": 128,
+  "cases_control_during": 118,
+  "handed_over_from_card": 4,
+  "cases_change": -0.07681211684096645,
+  "cases_low": -0.43457184531084814,
+  "cases_high": 0.5073106291995704,
+  "minutes_per_case_with_card": 16.8,
+  "minutes_per_case_control": 26.6,
+  "hours_pilot_before": 25.4,
+  "hours_pilot_during": 11.2,
+  "hours_change_vs_control": -0.44930853258463144
+ },
+ "owners": {
+  "web_office_cards_opened": 144,
+  "web_office_cards": 272,
+  "opened_share": 0.5294117647058824,
+  "answers": 175,
+  "makes_sense": 88,
+  "makes_sense_share": 0.5028571428571429,
+  "by_card": {
+   "one_reason": {
+    "answers": 42,
+    "makes_sense": 28
+   },
+   "several_changes": {
+    "answers": 123,
+    "makes_sense": 59
+   },
+   "nothing_stands_out": {
+    "answers": 10,
+    "makes_sense": 1
+   }
+  },
+  "opened_then_still_contacted": 23,
+  "still_contacted_share": 0.1597222222222222,
+  "weekly_openers": [
+   64,
+   57,
+   55,
+   57
+  ],
+  "weekly_use_share": 0.10949248120300752,
+  "survey_n": 58,
+  "survey_mean": 3.45,
+  "survey_by_card": {
+   "one_reason": {
+    "n": 8,
+    "mean": 3.88
+   },
+   "several_changes": {
+    "n": 46,
+    "mean": 3.5
+   },
+   "nothing_stands_out": {
+    "n": 4,
+    "mean": 2.0
+   }
+  },
+  "survey_4_or_5": 33,
+  "survey_1_or_2": 13
+ },
+ "money": {
+  "small_share_of_escalations": 0.6527,
+  "manager_cost_small_partners_month": 19581,
+  "manager_hours_small_partners_month": 457,
+  "manager_hours_change": -0.44930853258463144,
+  "saved_manager_month": 8798,
+  "tickets_avoided_month": 1022,
+  "saved_agent_month": 2129,
+  "saved_month": 10927,
+  "run_cost_month": 3334,
+  "run_cost_architecture": 5297,
+  "net_month": 7593,
+  "net_year": 91111,
+  "build": 35000,
+  "payback_months": 4.6,
+  "year_one_after_build": 56111,
+  "weak_case_net_month": 1485,
+  "cards_month_all_small_partners": 4335
+ },
+ "criteria": {
+  "go_tickets": 0.3,
+  "stop_tickets": 0.15,
+  "agreement_bar": 0.8
+ }
+}

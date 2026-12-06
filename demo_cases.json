@@ -1,0 +1,33 @@
+{
+ "about": "The three inputs of the live demo and the video. All three are rows of the frozen test set (testset/test_set.csv); what the city manager concluded is in data/escalations.csv.",
+ "cases": [
+  {
+   "n": 1,
+   "kind": "Typical case",
+   "ticket_id": "T110287",
+   "restaurant_id": "R27129",
+   "date": "2026-06-20",
+   "title": "One change, one reason",
+   "what_to_expect": "Orders down 40% in three weeks. One check fires. The card names the rating and points at the complaint behind it. The city manager wrote the same reason four days later."
+  },
+  {
+   "n": 2,
+   "kind": "Hard case",
+   "ticket_id": "T168064",
+   "restaurant_id": "R31964",
+   "typed_as": "r-31964 ",
+   "date": "2026-05-12",
+   "title": "Three changes in the same week",
+   "what_to_expect": "The id arrives the way owners type it. Delivery got slower, prices went up and the whole city was down 8%, all around 1 April. The card does not guess: it lists the three, most likely first. The city manager picked the first one."
+  },
+  {
+   "n": 3,
+   "kind": "Failure",
+   "ticket_id": "T135142",
+   "restaurant_id": "R39228",
+   "date": "2026-06-20",
+   "title": "The card is wrong",
+   "what_to_expect": "The card names the rating with 98% of the points. The city manager found a new competitor that the data pack does not show. The owner taps “This isn’t it”: the card goes to the city manager, the owner is told who answers and by when, and the disagreement is logged."
+  }
+ ]
+}
