@@ -42,9 +42,44 @@ prints the table below and rewrites `results/results.md`, `results/results.json`
 | Cards that say nothing stands out | 8 (3.0%); the city manager also found nothing in 2 |
 | Order counts on the card against payout statements | 979 of 979 restaurant-months match; cards blocked: 0 |
 
-Always answering "rating", the most common cause, agrees in 28.3% of test cases. The seven wrong cards, by cause, are in `results/results.md`.
+Always answering "rating", the most common cause, agrees in 28.3% of test cases.
 
 The card answers in one of three ways, and only the first is scored for agreement. Naming a reason in 25% of cases is the price of being right in 90% of them: with a lower bar the card names more and agrees less (33% named, 83% agreement in cross-validation at a bar of 0.80).
+
+## Known failures
+
+All 7 wrong one-reason cards (out of 67 named on the frozen test set) are grouped by cause in `results/results.md`, with ticket examples and actions taken:
+
+| Root cause | Count (of 7) | Example from test set | What was done about it |
+|---|---:|---|---|
+| Season/weather masked by a local check | 3 | `T787264` (`R44544`, Smoky Burger Bar, 2026-08-04): named **Rating** (92%), manager found **Season** | 0.82 bar pushes 32 of 39 seasonal cases to a ranked list; city drop still shown under "Also changed"; "This isn't it" hand-off |
+| New competitor not in lagged nearby-count feed | 2 | `T135142` (`R39228`, Brass Chopsticks, 2026-06-20 — demo case 3): named **Rating** (98%), manager found **New competitor** | One-tap "This isn't it" routes to city manager (2 working days SLA) with 6 checks attached and logs against 80% weekly audit; Step 2 adds competitor opening dates |
+| Overlapping local checks (price + rating) | 1 | `T521687` (`R39845`, Lucky Sushi, 2026-06-27): named **Prices** (85%), manager found **Rating** | Second check shown under "Also changed"; 0.82 bar keeps 71.7% of overlapping cases in list mode (manager's cause in top 3 for 87.6%) |
+| No explanation found by city manager | 1 | `T424815` (`R44948`, Hilltop Taqueria, 2026-06-09): named **Delivery time** (84%), manager found **No explanation** | "This isn't it" hand-off + weekly 50-card blind audit (in 6 of 7 "no explanation" test cases the card already abstained) |
+
+**Main coverage gap:** new competitors nearby. Because the pack's nearby-place count lags, 18 of 22 competitor test cases end as "what changed" lists instead of naming one reason. Adding competitor opening dates is Roadmap Step 2 (by 31 March 2027).
+
+## Versions and stand-ins
+
+**Fixed versions (frozen before scoring the test set):**
+
+| Component | Version / hash | Notes |
+|---|---|---|
+| Runtime | Python 3.9+ (standard library only) | Zero third-party packages, no LLM, no external APIs |
+| Decision rules | `delivo/rules.py` · sha256 `7fcf8e85412d8e01…` | Six fixed checks and thresholds |
+| Points table & bar | `delivo/points.json` · sha256 `839dfec33f21fd80…` | 19-feature logistic points, bar `0.82`, fitted on dev set only |
+| Card wording | `TEMPLATE_VERSION = "v1 (draft for Legal, 6 Dec 2026)"` | Fixed sentences in `delivo/card.py`, four public ranking factors only |
+| Data pack | Course Case 11 pack (`data/`, unchanged) | Daily series, payouts, reviews, menu prices, tickets, escalations |
+| Frozen dev / test split | `dev_set.csv` `0029d4b8636049a6…` / `test_set.csv` `86d7e1ca9254eca6…` | 475 dev (< 1 May 2026) / 265 test (1 May – 31 Aug 2026) |
+
+**Stand-ins used in the prototype:**
+
+| Stand-in in this repository | What it stands in for in production | Where documented |
+|---|---|---|
+| Simulated 4-week pilot (`pilot/`, seed `20261102`) | Live 4-week rollout in Jorvale vs 3 control cities (no real client exists in the course) | `pilot/README.md`, `pilot/data/parameters.json` |
+| Local SQLite desk (`var/desk.sqlite`) | Delivo's partner CRM / ticketing queue and weekly audit store | `delivo/store.py`, `delivo/server.py` |
+| Monthly payout CSV (`data/payouts_monthly.csv`) | Daily payout ledger for real-time reconciliation | `delivo/reconcile.py` |
+| Browser phone preview (`/owner`) | Mobile app push notification, partner web office, and support-chat card interception | `web/owner.html`, `web/desk.html` |
 
 ## The test set and what is frozen
 

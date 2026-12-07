@@ -2,6 +2,8 @@
 
 Test set: `testset/test_set.csv`, 265 escalations with a ticket opened between 2026-05-02 and 2026-08-31. sha256 `86d7e1ca9254eca6…`. It was not used to choose any threshold or point.
 
+**Versions.** Points table `delivo/points.json` sha256 `839dfec33f21fd80…` (bar `0.82`, fitted on dev set only); rules `delivo/rules.py` sha256 `7fcf8e85412d8e01…`; card templates `v1 (draft for Legal, 6 Dec 2026)`.
+
 **Metric.** Agreement: of the cards that name one main reason, the share where that reason is the cause the city manager wrote down for the same ticket.
 
 | | Result |
@@ -40,6 +42,33 @@ Test set: `testset/test_set.csv`, 265 escalations with a ticket opened between 2
 | Competitor | 1 | 1 | · | · | 1 | · | 18 | 1 | · | 22 |
 | Season | 2 | · | 1 | · | · | 2 | 32 | 2 | · | 39 |
 | No explanation | · | · | 1 | · | · | · | 4 | 2 | · | 7 |
+
+## Known failures
+
+Of the 67 cards that named one main reason, **7 disagreed with the city manager**, sorted below by root cause:
+
+### City-wide season or weather drop masked by a restaurant-level check (3 of 7)
+
+- `T883800` · `R24782` (Blue Door Steam Basket, Avelon, 2026-06-01): card named **Rating** (83%), city manager wrote **Season or weather** (fired checks: `rating`).
+- `T660148` · `R75268` (Happy Oven, Quenza, 2026-07-12): card named **Delivery** (88%), city manager wrote **Season or weather** (fired checks: `delivery+season+price`).
+- `T787264` · `R44544` (Smoky Burger Bar, Falloby, 2026-08-04): card named **Rating** (92%), city manager wrote **Season or weather** (fired checks: `rating+season`).
+- *What was done:* The 0.82 bar already pushes 32 of 39 seasonal test cases into a ranked list instead of guessing. When a single reason is named, the city-wide drop still appears under "Also changed", and "This isn't it" routes to the city manager.
+
+### New competitor nearby not yet visible in the lagged nearby-count feed (2 of 7)
+
+- `T135142` · `R39228` (Brass Chopsticks, Thessmar, 2026-06-20): card named **Rating** (98%), city manager wrote **New competitor nearby** (fired checks: `rating+season`).
+- `T585725` · `R68881` (Juniper Oven, Avelon, 2026-08-31): card named **Price** (93%), city manager wrote **New competitor nearby** (fired checks: `price+season`).
+- *What was done:* Owner taps "This isn't it" -> case goes to the city manager with all six checks attached (2 working days SLA) and logs a disagreement against the 80% weekly audit bar. Step 2 of the roadmap adds competitor opening dates (18 of 22 competitor test cases currently end as a list for the same reason).
+
+### Overlapping restaurant-level checks (prices and rating moved together) (1 of 7)
+
+- `T521687` · `R39845` (Lucky Sushi, Jorvale, 2026-06-27): card named **Price** (85%), city manager wrote **Rating fell below 4.5** (fired checks: `price+season+rating`).
+- *What was done:* Both checks are surfaced on the card (the second under "Also changed"), and the 0.82 bar keeps 71.7% of overlapping cases in list mode (where the manager's cause is in the top 3 in 87.6% of cases).
+
+### No explanation found by the city manager (1 of 7)
+
+- `T424815` · `R44948` (Hilltop Taqueria, Thessmar, 2026-06-09): card named **Delivery** (84%), city manager wrote **No explanation found** (fired checks: `delivery`).
+- *What was done:* Owner can contest via "This isn't it"; weekly 50-card blind audit tracks false certainty. In 6 of the 7 "no explanation" test cases the card already abstained (4 lists, 2 "nothing stands out").
 
 ## For comparison
 

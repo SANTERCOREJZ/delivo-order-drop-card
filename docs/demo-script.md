@@ -2,28 +2,28 @@
 
 8 December 2026 · Case 11 · Team 8 · 7:30 of talk, 3:00 of questions, in English.
 
-Slides: `demo-11-team8.pdf`. Backup for the live part: `video-11-team8.mp4` (same three inputs, same build).
+Slides: `demo-11-team8.pdf` (run from the auditorium computer). Backup for the live part: `video-11-team8.mp4` (1:42, same three inputs, same build, with both English voiceover and captions).
 
 ## Before we go on
 
 1. `python3 run.py` in the repository. Wait for "Ready"; the browser opens `http://127.0.0.1:8011`.
-2. On the start page press **Clear the log and the queue** so the City manager tab is empty.
-3. Open **Desk** and leave it on the **Card** tab with both input fields empty. Browser at 100% zoom, full screen.
-4. Keep the video open in a second window, paused at 0:00. If the laptop or the projector fails, play the video and talk over it.
+2. On the start page press **Clear the log and the queue** so the City manager tab and Log are empty.
+3. Open **Desk** (`/desk`) and leave it on the **Card** tab with both input fields empty. Turn on Do Not Disturb (no notifications/chats). Set browser zoom to **125%–150%** (check on the projector so all 3 columns fit cleanly without clipping the phone preview).
+4. Team roles on stage: **Alexander** = Context, Roadmap, and timekeeper on Blocks 2–3; **Artem** = Live demo driver and the only person who asks to play the backup video on the 10-second rule; **Georgy** = Results and clicker hand-off while Artem unplugs the laptop.
 
-## Timing
+## Timing (target 7:05, 25 s buffer before hard stop at 7:30)
 
 | Time | Slide | Who | What is said |
 |---|---|---|---|
-| 0:00 | 1 | Alexander | Client, what is wrong, what we built (the three lines on the slide, 30 seconds). |
-| 0:30 | 2 | Alexander | 3,690 tickets, 1,400 escalations and $30,000 a month, churn 2.1% to 3.2%, and 96% of escalations ending in one of six causes. Read the macro and the ticket. |
-| 1:05 | 3 | Alexander | The card in one picture: one number, one reason, one place to look, numbers that match the payout, and "This isn't it". Three kinds of answer: 25 / 72 / 3. |
-| 1:40 | 4, then the desk | Artem | Live demo, three cases (below). |
-| 4:25 | 5 | Georgy | Same metric twice: 89.6% on the frozen test set (60 of 67), 86.2% in the pilot (75 of 87). Bar 80%. Say the one-line pilot description. |
-| 5:10 | 6 | Georgy | Contacts −41% against control (interval −19% to −56%). Money: $8,798 + $2,129 − $3,334 = $7,593 a month; build back in 4.6 months. Main assumption and the weak case. |
-| 5:55 | 7 | Georgy | 3.5 of 5 from 58 owners; "Makes sense" 67% on one-reason cards, 48% on lists. Read the complaint. |
-| 6:30 | 8 | Alexander | Three steps with dates and the number that shows each worked. Main risk. |
-| 7:20 | | | Stop. Ten seconds of reserve. |
+| 0:00 | 1 | Alexander | Client, what is wrong, what we built — zero introductions, all three facts in 30 seconds. |
+| 0:30 | 2 | Alexander | 3,690 tickets (41%), 1,400 escalations ($30,000, 700 h), churn 2.1% → 3.2%, 96% known causes. Contrast macro M-01 with Brass Chopsticks ticket. Dashboards failed (12% stats, 4% PDF). |
+| 1:00 | 3 | Alexander | The card in one picture: one number, one reason (fixed Legal sentences), one place to look, payout match, "This isn't it". Three modes: 25 / 72 / 3. *(Artem moves to HDMI cable at 1:15.)* |
+| 1:30 | 4 → Desk | Artem | While plugging HDMI, introduce Slide 4 (3 frozen test-set rows, offline `python3 run.py`). Live demo on laptop: typical (40s), hard (40s), failure + hand-off + log (55s). |
+| 4:00 | 5 | Georgy | Same metric twice: 20 s on frozen test set (89.6%, 60/67 vs 80% bar, 979/979 payouts), 25 s on pilot (86.2%, 75/87 in Jorvale, 4 weeks, 532 partners, 373 cards; explain 3.3-pt gap via CV 84.5%). |
+| 4:45 | 6 | Georgy | Contacts −41% vs control (−19% to −56%, go-level −30%), manager hours −45% (27 → 17 min). One-line math: $8,798 + $2,129 − $3,334 = +$7,593/mo (payback 4.6 mo). Main assumption + weak case (+$1,485/mo). |
+| 5:25 | 7 | Georgy | 3.5/5 from 58 owners; "Makes sense" 67% one-reason vs 48% lists. Read the noodle-bar complaint and state what we changed / are fixing (sorted most-likely-first, 6 checks attached for manager, "which one first" in Step 2). |
+| 6:05 | 8 | Alexander | Three dated steps with targets (Jan: 4 cities ≥30% down; Mar: 35% one-reason at ≥80%; Jun: all 30 cities, churn −0.3 pts). Main risk & stop rule (under −15% → keep desk internal). |
+| 7:05 | | | Stop. 25 seconds of reserve for cable switch and pacing. |
 
 ## Live demo: exact inputs
 
@@ -53,7 +53,7 @@ All three restaurants are rows of `testset/test_set.csv`. Type the id and the da
 - Choose **New competitor nearby**, type a short note ("New noodle bar two streets away"), press **Send answer**.
 - Open the **Log** tab: "The owner's answer, the hand-off and the manager's finding are recorded. This card counts against the 80% bar. A new place two streets away is not in our data yet; that is step 2 of the roadmap."
 
-If a step fails on stage: say "the video shows the same run", switch to the video at the matching case (0:09 typical, 0:31 hard, 0:57 failure) and keep talking. The video is 1:42 long and has captions, no voice.
+If a step fails on stage (10-second rule): wait at most 10 seconds while saying what the screen should show, then Artem asks the chair to play `video-11-team8.mp4`. The video is 1:42 long and has both English voiceover and captions (0:09 typical, 0:32 hard, 0:58 failure). After the video, continue directly with Block 3 (Georgy trims ~10 s from Slide 5 to stay inside 7:30).
 
 ## Questions: the answer first
 

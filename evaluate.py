@@ -20,10 +20,11 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
+from delivo.card import TEMPLATE_VERSION  # noqa: E402
 from delivo.data import CAUSE_NAMES, CAUSES, Pack  # noqa: E402
 from delivo.features import evidence  # noqa: E402
 from delivo.reconcile import reconcile  # noqa: E402
-from delivo.rules import decide, load_points  # noqa: E402
+from delivo.rules import POINTS_PATH, decide, load_points  # noqa: E402
 
 THRESHOLD = 0.80  # pitch, slide 7: "same cause as city managers in >= 80% of cases"
 SHORT = {"rating": "Rating", "price": "Price", "delivery": "Delivery", "promo": "Promo ended",
@@ -111,14 +112,23 @@ def pct(a, b):
     return f"{a / b:.1%}" if b else "n/a"
 
 
-def write_markdown(test: dict, dev: dict, points: dict) -> str:
+def _sha256(path: str) -> str:
+    return hashlib.sha256(open(path, "rb").read()).hexdigest()
+
+
+def write_markdown(test: dict, dev: dict, points: dict, pack: Pack) -> str:
     t = test
     verdict = "met" if t["agreement"] is not None and t["agreement"] >= THRESHOLD else "not met"
+    points_sha = _sha256(POINTS_PATH)[:16]
+    rules_sha = _sha256(os.path.join(ROOT, "delivo", "rules.py"))[:16]
     L = []
     L.append("# Results on the frozen test set\n")
     L.append(f"Test set: `testset/test_set.csv`, {t['cases']} escalations with a ticket opened between "
              f"{t['period'][0]} and {t['period'][1]}. sha256 `{t['file_sha256'][:16]}…`. "
              "It was not used to choose any threshold or point.\n")
+    L.append(f"**Versions.** Points table `delivo/points.json` sha256 `{points_sha}…` (bar `{points['threshold']}`, "
+             f"fitted on dev set only); rules `delivo/rules.py` sha256 `{rules_sha}…`; "
+             f"card templates `{TEMPLATE_VERSION}`.\n")
     L.append("**Metric.** Agreement: of the cards that name one main reason, the share where that reason "
              "is the cause the city manager wrote down for the same ticket.\n")
     L.append("| | Result |\n|---|---|")
@@ -152,6 +162,51 @@ def write_markdown(test: dict, dev: dict, points: dict) -> str:
         vals = [t["confusion"].get(f"{a}|{b}", 0) for b in cols]
         L.append(f"| {SHORT[a]} | " + " | ".join(str(v) if v else "·" for v in vals) + f" | {sum(vals)} |")
     L.append("")
+    L.append("## Known failures\n")
+    wrong = [p for p in t["predictions"] if p["card_status"] == "one_reason" and p["agrees"] == 0]
+    L.append(f"Of the {t['one_reason']} cards that named one main reason, **{len(wrong)} disagreed with the city manager**, "
+             "sorted below by root cause:\n")
+    groups = [
+        (
+            "City-wide season or weather drop masked by a restaurant-level check",
+            lambda p: p["city_manager_cause"] == "season",
+            "The 0.82 bar already pushes 32 of 39 seasonal test cases into a ranked list instead of guessing. "
+            "When a single reason is named, the city-wide drop still appears under \"Also changed\", and \"This isn't it\" routes to the city manager.",
+        ),
+        (
+            "New competitor nearby not yet visible in the lagged nearby-count feed",
+            lambda p: p["city_manager_cause"] == "competitor",
+            "Owner taps \"This isn't it\" -> case goes to the city manager with all six checks attached (2 working days SLA) "
+            "and logs a disagreement against the 80% weekly audit bar. Step 2 of the roadmap adds competitor opening dates "
+            "(18 of 22 competitor test cases currently end as a list for the same reason).",
+        ),
+        (
+            "Overlapping restaurant-level checks (prices and rating moved together)",
+            lambda p: p["city_manager_cause"] in ("rating", "price", "delivery", "promo"),
+            "Both checks are surfaced on the card (the second under \"Also changed\"), and the 0.82 bar keeps 71.7% of "
+            "overlapping cases in list mode (where the manager's cause is in the top 3 in 87.6% of cases).",
+        ),
+        (
+            "No explanation found by the city manager",
+            lambda p: p["city_manager_cause"] == "none",
+            "Owner can contest via \"This isn't it\"; weekly 50-card blind audit tracks false certainty. "
+            "In 6 of the 7 \"no explanation\" test cases the card already abstained (4 lists, 2 \"nothing stands out\").",
+        ),
+    ]
+    for title, pred_fn, action in groups:
+        cases = [p for p in wrong if pred_fn(p)]
+        if not cases:
+            continue
+        L.append(f"### {title} ({len(cases)} of {len(wrong)})\n")
+        for p in cases:
+            rest = pack.restaurants[p["restaurant_id"]]
+            L.append(
+                f"- `{p['ticket_id']}` · `{p['restaurant_id']}` ({rest['name']}, {rest['city']}, {p['ticket_date']}): "
+                f"card named **{SHORT[p['card_main_reason']]}** ({p['confidence']:.0%}), "
+                f"city manager wrote **{CAUSE_NAMES[p['city_manager_cause']]}** "
+                f"(fired checks: `{p['changes_listed']}`)."
+            )
+        L.append(f"- *What was done:* {action}\n")
     L.append("## For comparison\n")
     L.append(f"- Development set (`testset/dev_set.csv`, {dev['cases']} escalations before 1 May 2026, used to fit the points): "
              f"agreement {pct(dev['agreed'], dev['one_reason'])} on {dev['one_reason']} cards that name one reason "
@@ -180,12 +235,22 @@ def main():
         w.writeheader()
         w.writerows(preds)
     test["predictions"] = preds
-    md = write_markdown(test, dev, points)
+    md = write_markdown(test, dev, points, pack)
     test.pop("predictions")
     with open(os.path.join(out, "results.md"), "w", encoding="utf-8") as fh:
         fh.write(md)
     with open(os.path.join(out, "results.json"), "w", encoding="utf-8") as fh:
-        json.dump({"threshold": THRESHOLD, "confidence_threshold": points["threshold"], "test": test, "dev": dev}, fh, indent=1)
+        json.dump({
+            "threshold": THRESHOLD,
+            "confidence_threshold": points["threshold"],
+            "versions": {
+                "points_sha256": _sha256(POINTS_PATH),
+                "rules_sha256": _sha256(os.path.join(ROOT, "delivo", "rules.py")),
+                "template_version": TEMPLATE_VERSION,
+            },
+            "test": test,
+            "dev": dev,
+        }, fh, indent=1)
         fh.write("\n")
     print(md)
 
